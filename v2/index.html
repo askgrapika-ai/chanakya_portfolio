@@ -330,7 +330,7 @@
         <a href="#featured" class="hover:text-[var(--accent)] transition-colors">02 FEATURED</a>
         <a href="#about" class="hover:text-[var(--accent)] transition-colors">03 ABOUT</a>
         <a href="#workflow" class="hover:text-[var(--accent)] transition-colors">04 WORKFLOW</a>
-        <a href="#work-archive" class="hover:text-[var(--accent)] transition-colors">05 ARCHIVE</a>
+        <a href="#works" class="hover:text-[var(--accent)] transition-colors">05 WORKS</a>
         <a href="#contact" class="hover:text-[var(--accent)] transition-colors">06 CONTACT</a>
       </nav>
 
@@ -407,7 +407,7 @@
         <h2 class="text-2xl sm:text-4xl font-display font-extrabold text-[#F2EFE9]">FIVE CREATIVE WORLDS</h2>
       </div>
       <span class="font-mono text-xs text-[#8E8D94]">
-        Hover to preview · Click to filter work archive
+        Hover to preview · Click to filter works
       </span>
     </div>
 
@@ -1789,20 +1789,20 @@
 
   </section>
 
+    <!-- ======================================================== -->
+  <!-- 05. DISCIPLINE WORKS GALLERY (Complete 38 Projects)       -->
   <!-- ======================================================== -->
-  <!-- 05. DISCIPLINE WORK EXPLORER (6-8 Projects Per Discipline)-->
-  <!-- ======================================================== -->
-  <section id="work-archive" class="py-24 px-6 sm:px-12 max-w-[1800px] mx-auto border-t border-[#232328]">
+  <section id="works" class="py-24 px-6 sm:px-12 max-w-[1800px] mx-auto border-t border-[#232328]">
     
     <div class="flex flex-col sm:flex-row justify-between sm:items-end gap-6 pb-12">
       <div>
-        <span class="font-mono text-xs text-[var(--accent)] tracking-widest uppercase">SECTION SPECIFIC ARCHIVE</span>
-        <h2 class="text-3xl sm:text-6xl font-display font-extrabold text-[#F2EFE9] tracking-tight mt-1">DISCIPLINE WORK</h2>
+        <span class="font-mono text-xs text-[var(--accent)] tracking-widest uppercase">COMPLETE WORKS &amp; DISCIPLINES</span>
+        <h2 class="text-3xl sm:text-6xl font-display font-extrabold text-[#F2EFE9] tracking-tight mt-1">ALL WORKS</h2>
       </div>
 
       <!-- Filter Buttons matching the 5 Disciplines -->
       <div class="flex flex-wrap gap-2 font-mono text-xs">
-        <button onclick="filterV2Work('all')" id="v2btn-all" class="v2-filter-btn px-4 py-2 rounded-full bg-[var(--accent)] text-[#0E0E10] font-bold transition-all">ALL (38+)</button>
+        <button onclick="filterV2Work('all')" id="v2btn-all" class="v2-filter-btn px-4 py-2 rounded-full bg-[var(--accent)] text-[#0E0E10] font-bold transition-all">ALL (38)</button>
         <button onclick="filterV2Work('ai-film')" id="v2btn-ai-film" class="v2-filter-btn px-4 py-2 rounded-full bg-[#151518] text-[#8E8D94] hover:text-[#F2EFE9] border border-[#232328] transition-all">AI FILM (12)</button>
         <button onclick="filterV2Work('graphic-design')" id="v2btn-graphic-design" class="v2-filter-btn px-4 py-2 rounded-full bg-[#151518] text-[#8E8D94] hover:text-[#F2EFE9] border border-[#232328] transition-all">GRAPHIC (8)</button>
         <button onclick="filterV2Work('ui-ux')" id="v2btn-ui-ux" class="v2-filter-btn px-4 py-2 rounded-full bg-[#151518] text-[#8E8D94] hover:text-[#F2EFE9] border border-[#232328] transition-all">UI / UX (6)</button>
@@ -1814,240 +1814,578 @@
     <!-- The Tailored Projects Grid -->
     <div id="v2-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 pt-4">
 
-      <!-- AI FILM 01: Shiv Tandav -->
+      <!-- AI-FILM: Shiv Tandav -->
       <div class="v2-card v2-ai-film rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
-        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openVideoModal('https://player.vimeo.com/video/1216900813', 'Shiv Tandav — The Eternal Force')" data-cursor="PLAY">
+
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openVideoModal('https://player.vimeo.com/video/1216900813', 'Shiv Tandav')" data-cursor="PLAY">
           <img src="https://i.vimeocdn.com/video/2188450696-bd35b8644b77f05b560998bc77af4487d9a5f9d4a25ef5f3dab96e617b0ee021-d_640?region=us" alt="Shiv Tandav" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
           <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">AI CINEMA</span>
           <div class="absolute inset-0 flex items-center justify-center bg-black/30 group-hover:bg-transparent">
             <span class="w-10 h-10 rounded-full bg-[var(--accent)] text-[#0E0E10] flex items-center justify-center font-bold text-sm shadow-xl">▶</span>
           </div>
         </div>
-        <div class="p-6 space-y-3">
+        <div class="p-6 space-y-2.5">
           <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Shiv Tandav</h4>
-          <p class="font-mono text-xs text-[#8E8D94]">Behind the scenes: Prompt camera trajectory, cosmological style tokens, multi-pass motion upscale.</p>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Behind the scenes: Prompt camera trajectory, cosmological style tokens, multi-pass motion upscale.</p>
           <button onclick="openVideoModal('https://player.vimeo.com/video/1216900813', 'Shiv Tandav')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-2">PLAY WITH AUDIO →</button>
         </div>
       </div>
 
-      <!-- AI FILM 02: Alone -->
+      <!-- AI-FILM: Alone -->
       <div class="v2-card v2-ai-film rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
-        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openVideoModal('https://player.vimeo.com/video/1216900814', 'Alone — AI Narrative Short Film')" data-cursor="PLAY">
+
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openVideoModal('https://player.vimeo.com/video/1216900814', 'Alone')" data-cursor="PLAY">
           <img src="https://i.vimeocdn.com/video/2188451076-55bbb65a640487d60e1115d0ea1daa5bd486c6d91b80b80908e34ef091e9d018-d_640?region=us" alt="Alone" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
           <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">AI SHORT FILM</span>
           <div class="absolute inset-0 flex items-center justify-center bg-black/30 group-hover:bg-transparent">
             <span class="w-10 h-10 rounded-full bg-[var(--accent)] text-[#0E0E10] flex items-center justify-center font-bold text-sm shadow-xl">▶</span>
           </div>
         </div>
-        <div class="p-6 space-y-3">
+        <div class="p-6 space-y-2.5">
           <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Alone</h4>
-          <p class="font-mono text-xs text-[#8E8D94]">Behind the scenes: Emotional pacing, surreal isolation landscapes, generative ambient soundscapes.</p>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Behind the scenes: Emotional pacing, surreal isolation landscapes, generative ambient soundscapes.</p>
           <button onclick="openVideoModal('https://player.vimeo.com/video/1216900814', 'Alone')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-2">PLAY FILM →</button>
         </div>
       </div>
 
-      <!-- AI FILM 03: Annadanam -->
+      <!-- AI-FILM: Annadanam -->
       <div class="v2-card v2-ai-film rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
-        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openVideoModal('https://player.vimeo.com/video/1242818468', 'Annadanam — Cultural AI Film')" data-cursor="PLAY">
+
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openVideoModal('https://player.vimeo.com/video/1242818468', 'Annadanam')" data-cursor="PLAY">
           <img src="https://i.vimeocdn.com/video/2221175698-afafddd15c24a45cfe60e9b7c9f60d066a96e15ff6662f3147ec9217d9241ab1-d_640?region=us" alt="Annadanam" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
           <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">HERITAGE AI</span>
           <div class="absolute inset-0 flex items-center justify-center bg-black/30 group-hover:bg-transparent">
             <span class="w-10 h-10 rounded-full bg-[var(--accent)] text-[#0E0E10] flex items-center justify-center font-bold text-sm shadow-xl">▶</span>
           </div>
         </div>
-        <div class="p-6 space-y-3">
+        <div class="p-6 space-y-2.5">
           <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Annadanam</h4>
-          <p class="font-mono text-xs text-[#8E8D94]">Behind the scenes: Traditional Indian sacred offering portrayed through photorealistic generative cinematography.</p>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Traditional Indian sacred offering portrayed through photorealistic generative cinematography.</p>
           <button onclick="openVideoModal('https://player.vimeo.com/video/1242818468', 'Annadanam')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-2">PLAY FILM →</button>
         </div>
       </div>
 
+      <!-- AI-FILM: The Ride Invitation -->
+      <div class="v2-card v2-ai-film rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
 
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openVideoModal('https://player.vimeo.com/video/1242827116', 'The Ride Invitation')" data-cursor="PLAY">
+          <img src="https://i.vimeocdn.com/video/2221187389-b72cc4e3c53833c58524899d82e77760b053b155594b8ddd8e65925eae7d99f5-d_640?region=us" alt="The Ride Invitation" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">EVENT CINEMATICS</span>
+          <div class="absolute inset-0 flex items-center justify-center bg-black/30 group-hover:bg-transparent">
+            <span class="w-10 h-10 rounded-full bg-[var(--accent)] text-[#0E0E10] flex items-center justify-center font-bold text-sm shadow-xl">▶</span>
+          </div>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">The Ride Invitation</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">High-octane motorcycle journey cinematic with generative atmospheric smoke and lighting.</p>
+          <button onclick="openVideoModal('https://player.vimeo.com/video/1242827116', 'The Ride Invitation')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-2">PLAY TEASER →</button>
+        </div>
+      </div>
 
-      <!-- GRAPHIC 01: Bhavodvegam Poster -->
+      <!-- AI-FILM: Mystery Popups -->
+      <div class="v2-card v2-ai-film rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openVideoModal('https://player.vimeo.com/video/1242821653', 'Mystery Popups')" data-cursor="PLAY">
+          <img src="https://i.vimeocdn.com/video/2221180397-f5b673ae3bb1cacccc2f6ebee43c0bfa4edef5193179d409d25e84af561e962b-d_640?region=us" alt="Mystery Popups" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">COMMERCIAL AD</span>
+          <div class="absolute inset-0 flex items-center justify-center bg-black/30 group-hover:bg-transparent">
+            <span class="w-10 h-10 rounded-full bg-[var(--accent)] text-[#0E0E10] flex items-center justify-center font-bold text-sm shadow-xl">▶</span>
+          </div>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Mystery Popups</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">High-energy commercial cut featuring synthetic motion dynamics and product visual effects.</p>
+          <button onclick="openVideoModal('https://player.vimeo.com/video/1242821653', 'Mystery Popups')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-2">PLAY AD →</button>
+        </div>
+      </div>
+
+      <!-- AI-FILM: Friendship Bands Campaign -->
+      <div class="v2-card v2-ai-film rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openVideoModal('https://player.vimeo.com/video/1242821541', 'Friendship Bands Campaign')" data-cursor="PLAY">
+          <img src="https://i.vimeocdn.com/video/2221179143-83529210ad9626521b192b3d50403757b5c4e9f31ed516695d14fc2e77a8c0dd-d_640?region=us" alt="Friendship Bands Campaign" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">CAMPAIGN SHORT</span>
+          <div class="absolute inset-0 flex items-center justify-center bg-black/30 group-hover:bg-transparent">
+            <span class="w-10 h-10 rounded-full bg-[var(--accent)] text-[#0E0E10] flex items-center justify-center font-bold text-sm shadow-xl">▶</span>
+          </div>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Friendship Bands Campaign</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Narrative social campaign spot with character continuity and emotional warmth.</p>
+          <button onclick="openVideoModal('https://player.vimeo.com/video/1242821541', 'Friendship Bands Campaign')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-2">PLAY CAMPAIGN →</button>
+        </div>
+      </div>
+
+      <!-- AI-FILM: Samurai 2K Design Sheet -->
+      <div class="v2-card v2-ai-film rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20&%20Film/Character%20design/Samurai_character_design_sheet_2K_20261008175008.jpg', 'Samurai 2K Design Sheet')" data-cursor="VIEW">
+          <img src="../assets/AI%20&%20Film/Character%20design/Samurai_character_design_sheet_2K_20261008175008.jpg" alt="Samurai 2K Design Sheet" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">CHARACTER DESIGN</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Samurai 2K Design Sheet</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Master character turnaround sheet maintaining anatomical tokens, armor fidelity, and fabric texture.</p>
+          <button onclick="openImageModal('../assets/AI%20&%20Film/Character%20design/Samurai_character_design_sheet_2K_20261008175008.jpg', 'Samurai 2K Design Sheet')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">INSPECT DESIGN ↗</button>
+        </div>
+      </div>
+
+      <!-- AI-FILM: Katana Dynamic Strike -->
+      <div class="v2-card v2-ai-film rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20&%20Film/Character%20design/Samurai_performing_katana_strike_2K_20261008181238.jpg', 'Katana Dynamic Strike')" data-cursor="VIEW">
+          <img src="../assets/AI%20&%20Film/Character%20design/Samurai_performing_katana_strike_2K_20261008181238.jpg" alt="Katana Dynamic Strike" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">COMBAT DYNAMICS</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Katana Dynamic Strike</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Dynamic kinematic combat keyframe capturing blade trajectory, motion blur, and particle sparks.</p>
+          <button onclick="openImageModal('../assets/AI%20&%20Film/Character%20design/Samurai_performing_katana_strike_2K_20261008181238.jpg', 'Katana Dynamic Strike')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">FULLSCREEN VIEW ↗</button>
+        </div>
+      </div>
+
+      <!-- AI-FILM: Samurai & Yakuza Clash -->
+      <div class="v2-card v2-ai-film rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20&%20Film/Character%20design/Samurai_and_yakuza_sword_clash_2K_20261008181815.jpg', 'Samurai & Yakuza Clash')" data-cursor="VIEW">
+          <img src="../assets/AI%20&%20Film/Character%20design/Samurai_and_yakuza_sword_clash_2K_20261008181815.jpg" alt="Samurai & Yakuza Clash" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">CINEMATIC KEYFRAME</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Samurai & Yakuza Clash</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Dual-character dramatic tension keyframe in rain-drenched neon alleyway composition.</p>
+          <button onclick="openImageModal('../assets/AI%20&%20Film/Character%20design/Samurai_and_yakuza_sword_clash_2K_20261008181815.jpg', 'Samurai & Yakuza Clash')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">FULLSCREEN VIEW ↗</button>
+        </div>
+      </div>
+
+      <!-- AI-FILM: Character 360° Turnaround -->
+      <div class="v2-card v2-ai-film rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20&%20Film/Character%20design/turnaround.jpeg', 'Character 360° Turnaround')" data-cursor="VIEW">
+          <img src="../assets/AI%20&%20Film/Character%20design/turnaround.jpeg" alt="Character 360° Turnaround" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">3D PREVIS</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Character 360° Turnaround</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Multi-angle orthographic model turnaround for 3D topology reference and costume design.</p>
+          <button onclick="openImageModal('../assets/AI%20&%20Film/Character%20design/turnaround.jpeg', 'Character 360° Turnaround')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">INSPECT TURNAROUND ↗</button>
+        </div>
+      </div>
+
+      <!-- AI-FILM: Cinematic Storyboard Matrix -->
+      <div class="v2-card v2-ai-film rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20&%20Film/storyboards/STORYBOARD.jpeg', 'Cinematic Storyboard Matrix')" data-cursor="VIEW">
+          <img src="../assets/AI%20&%20Film/storyboards/STORYBOARD.jpeg" alt="Cinematic Storyboard Matrix" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">STORYBOARD MATRIX</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Cinematic Storyboard Matrix</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Pre-production camera shot progression, panel layout, composition angles, and focal depths.</p>
+          <button onclick="openImageModal('../assets/AI%20&%20Film/storyboards/STORYBOARD.jpeg', 'Cinematic Storyboard Matrix')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">INSPECT PANELS ↗</button>
+        </div>
+      </div>
+
+      <!-- AI-FILM: Luxury Jewellery Commercial -->
+      <div class="v2-card v2-ai-film rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20&%20Film/storyboards/jewellery%20storyboard.jpeg', 'Luxury Jewellery Commercial')" data-cursor="VIEW">
+          <img src="../assets/AI%20&%20Film/storyboards/jewellery%20storyboard.jpeg" alt="Luxury Jewellery Commercial" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">COMMERCIAL STORYBOARD</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Luxury Jewellery Commercial</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Director storyboard for luxury jewellery brand spec commercial with lighting notes and pacing.</p>
+          <button onclick="openImageModal('../assets/AI%20&%20Film/storyboards/jewellery%20storyboard.jpeg', 'Luxury Jewellery Commercial')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">INSPECT BOARD ↗</button>
+        </div>
+      </div>
+
+      <!-- GRAPHIC-DESIGN: Bhavodvegam Official Poster -->
       <div class="v2-card v2-graphic-design rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
-        <div class="relative h-80 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/Graphic%20Design/Posters/bhavodvegam%20poster%202.1.jpg', 'Bhavodvegam Theatrical Poster')" data-cursor="VIEW">
-          <img src="../assets/Graphic%20Design/Posters/bhavodvegam%20poster%202.1.jpg" alt="Poster" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+
+        <div class="relative h-80 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/Graphic%20Design/Posters/bhavodvegam%20poster%202.1.jpg', 'Bhavodvegam Official Poster')" data-cursor="VIEW">
+          <img src="../assets/Graphic%20Design/Posters/bhavodvegam%20poster%202.1.jpg" alt="Bhavodvegam Official Poster" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
           <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">THEATRICAL POSTER</span>
         </div>
-        <div class="p-6 space-y-2">
-          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Bhavodvegam Poster</h4>
-          <p class="font-mono text-xs text-[#8E8D94]">Theatrical mass-media cinematic poster with custom typography and dramatic lighting.</p>
-          <button onclick="openImageModal('../assets/Graphic%20Design/Posters/bhavodvegam%20poster%202.1.jpg', 'Bhavodvegam')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">FULLSCREEN ZOOM ↗</button>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Bhavodvegam Official Poster</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Theatrical mass-media cinematic poster with custom typography, grit textures, and dramatic lighting.</p>
+          <button onclick="openImageModal('../assets/Graphic%20Design/Posters/bhavodvegam%20poster%202.1.jpg', 'Bhavodvegam Official Poster')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">FULLSCREEN ZOOM ↗</button>
         </div>
       </div>
 
-      <!-- GRAPHIC 02: Dasu Vegi Poster -->
+      <!-- GRAPHIC-DESIGN: Dasu Vegi Theatrical Poster -->
       <div class="v2-card v2-graphic-design rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
-        <div class="relative h-80 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/Graphic%20Design/Posters/8%20x%2012%20dasu%20vegi%202.jpg', 'Dasu Vegi Event Poster')" data-cursor="VIEW">
-          <img src="../assets/Graphic%20Design/Posters/8%20x%2012%20dasu%20vegi%202.jpg" alt="Poster" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+
+        <div class="relative h-80 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/Graphic%20Design/Posters/8%20x%2012%20dasu%20vegi%202.jpg', 'Dasu Vegi Theatrical Poster')" data-cursor="VIEW">
+          <img src="../assets/Graphic%20Design/Posters/8%20x%2012%20dasu%20vegi%202.jpg" alt="Dasu Vegi Theatrical Poster" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
           <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">EVENT POSTER</span>
         </div>
-        <div class="p-6 space-y-2">
-          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Dasu Vegi Visual</h4>
-          <p class="font-mono text-xs text-[#8E8D94]">High-contrast portrait composition with layered typography and color theory.</p>
-          <button onclick="openImageModal('../assets/Graphic%20Design/Posters/8%20x%2012%20dasu%20vegi%202.jpg', 'Dasu Vegi')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">FULLSCREEN ZOOM ↗</button>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Dasu Vegi Theatrical Poster</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">High-contrast portrait composition with layered editorial typography and color theory.</p>
+          <button onclick="openImageModal('../assets/Graphic%20Design/Posters/8%20x%2012%20dasu%20vegi%202.jpg', 'Dasu Vegi Theatrical Poster')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">FULLSCREEN ZOOM ↗</button>
         </div>
       </div>
 
-      <!-- GRAPHIC 03: Tammu Birthday CDP -->
+      <!-- GRAPHIC-DESIGN: Hero Theatrical CDP -->
       <div class="v2-card v2-graphic-design rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
-        <div class="relative h-80 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/Graphic%20Design/Posters/tammu%20bday.jpg', 'Celebrity Birthday Poster')" data-cursor="VIEW">
-          <img src="../assets/Graphic%20Design/Posters/tammu%20bday.jpg" alt="Poster" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+
+        <div class="relative h-80 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/Graphic%20Design/Posters/tammu%20bday.jpg', 'Hero Theatrical CDP')" data-cursor="VIEW">
+          <img src="../assets/Graphic%20Design/Posters/tammu%20bday.jpg" alt="Hero Theatrical CDP" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
           <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">MASS POSTER</span>
         </div>
-        <div class="p-6 space-y-2">
+        <div class="p-6 space-y-2.5">
           <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Hero Theatrical CDP</h4>
-          <p class="font-mono text-xs text-[#8E8D94]">Festival celebratory poster, multi-source lighting, and dynamic brush typography.</p>
-          <button onclick="openImageModal('../assets/Graphic%20Design/Posters/tammu%20bday.jpg', 'Hero Theatrical')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">FULLSCREEN ZOOM ↗</button>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Festival celebratory poster with dynamic brush typography, multi-point lighting, and energy trails.</p>
+          <button onclick="openImageModal('../assets/Graphic%20Design/Posters/tammu%20bday.jpg', 'Hero Theatrical CDP')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">FULLSCREEN ZOOM ↗</button>
         </div>
       </div>
 
-      <!-- UI/UX 01: ScriptSight -->
+      <!-- GRAPHIC-DESIGN: PSPK Common Display Poster -->
+      <div class="v2-card v2-graphic-design rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+
+        <div class="relative h-80 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/Graphic%20Design/Posters/pspk%20cdp.jpg', 'PSPK Common Display Poster')" data-cursor="VIEW">
+          <img src="../assets/Graphic%20Design/Posters/pspk%20cdp.jpg" alt="PSPK Common Display Poster" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">CELEBRITY PUBLICITY</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">PSPK Common Display Poster</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Mass cinematic fan artwork with layered atmospheric dust, golden rim lighting, and bold title styling.</p>
+          <button onclick="openImageModal('../assets/Graphic%20Design/Posters/pspk%20cdp.jpg', 'PSPK Common Display Poster')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">FULLSCREEN ZOOM ↗</button>
+        </div>
+      </div>
+
+      <!-- GRAPHIC-DESIGN: SSMB Birthday Tribute -->
+      <div class="v2-card v2-graphic-design rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+
+        <div class="relative h-80 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/Graphic%20Design/Posters/ssmb%20bday%20cdp.jpg', 'SSMB Birthday Tribute')" data-cursor="VIEW">
+          <img src="../assets/Graphic%20Design/Posters/ssmb%20bday%20cdp.jpg" alt="SSMB Birthday Tribute" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">PUBLIC RELATIONS</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">SSMB Birthday Tribute</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Clean corporate yet mass celebratory aesthetic with fine detail retouching and gradient typography.</p>
+          <button onclick="openImageModal('../assets/Graphic%20Design/Posters/ssmb%20bday%20cdp.jpg', 'SSMB Birthday Tribute')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">FULLSCREEN ZOOM ↗</button>
+        </div>
+      </div>
+
+      <!-- GRAPHIC-DESIGN: ASK Grapika Stationery -->
+      <div class="v2-card v2-graphic-design rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+
+        <div class="relative h-80 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/Graphic%20Design/Business%20cards/ASK%20Grapika%20VC%20Front.jpg', 'ASK Grapika Stationery')" data-cursor="VIEW">
+          <img src="../assets/Graphic%20Design/Business%20cards/ASK%20Grapika%20VC%20Front.jpg" alt="ASK Grapika Stationery" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">CORPORATE IDENTITY</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">ASK Grapika Stationery</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Premium business stationery suite featuring spot UV, foil stamping aesthetics, and clean geometry.</p>
+          <button onclick="openImageModal('../assets/Graphic%20Design/Business%20cards/ASK%20Grapika%20VC%20Front.jpg', 'ASK Grapika Stationery')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">INSPECT CARD ↗</button>
+        </div>
+      </div>
+
+      <!-- GRAPHIC-DESIGN: Artisanal Coffee Card -->
+      <div class="v2-card v2-graphic-design rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+
+        <div class="relative h-80 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/Graphic%20Design/Business%20cards/coffee%20shop.jpg', 'Artisanal Coffee Card')" data-cursor="VIEW">
+          <img src="../assets/Graphic%20Design/Business%20cards/coffee%20shop.jpg" alt="Artisanal Coffee Card" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">CAFE BRANDING</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Artisanal Coffee Card</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Minimalist earthy palette business card with custom stamp emblem and textured cardstock finish.</p>
+          <button onclick="openImageModal('../assets/Graphic%20Design/Business%20cards/coffee%20shop.jpg', 'Artisanal Coffee Card')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">INSPECT CARD ↗</button>
+        </div>
+      </div>
+
+      <!-- GRAPHIC-DESIGN: Luxury Gift Voucher Suite -->
+      <div class="v2-card v2-graphic-design rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+
+        <div class="relative h-80 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/Graphic%20Design/Vouchurs%20and%20coupons/Voucher%201%20Front.jpg', 'Luxury Gift Voucher Suite')" data-cursor="VIEW">
+          <img src="../assets/Graphic%20Design/Vouchurs%20and%20coupons/Voucher%201%20Front.jpg" alt="Luxury Gift Voucher Suite" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">PRINT & PACKAGING</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Luxury Gift Voucher Suite</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Exclusive voucher design with security pattern borders, metallic foils, and bespoke voucher numbers.</p>
+          <button onclick="openImageModal('../assets/Graphic%20Design/Vouchurs%20and%20coupons/Voucher%201%20Front.jpg', 'Luxury Gift Voucher Suite')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">INSPECT VOUCHER ↗</button>
+        </div>
+      </div>
+
+      <!-- UI-UX: ScriptSight Case Study -->
       <div class="v2-card v2-ui-ux rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
-        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openBehanceModal('https://www.behance.net/embed/project/252154409?ilo0=1', 'ScriptSight')" data-cursor="VIEW">
-          <img src="../assets/UI%20UX/web%20UI/ScriptSight%20-%20Landing%20Page.jpg" alt="ScriptSight" loading="lazy" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500">
+
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openBehanceModal('https://www.behance.net/embed/project/252154409?ilo0=1', 'ScriptSight Case Study')" data-cursor="VIEW">
+          <img src="../assets/UI%20UX/web%20UI/ScriptSight%20-%20Landing%20Page.jpg" alt="ScriptSight Case Study" loading="lazy" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500">
           <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">CASE STUDY · SAAS</span>
         </div>
-        <div class="p-6 space-y-3">
+        <div class="p-6 space-y-2.5">
           <h4 class="font-display font-bold text-lg text-[#F2EFE9]">ScriptSight Case Study</h4>
-          <p class="font-mono text-xs text-[#8E8D94]">Problem: Complex script metrics overwhelm writers. Process: Modular telemetry HUDs. Outcome: High conversion SaaS layout.</p>
-          <button onclick="openBehanceModal('https://www.behance.net/embed/project/252154409?ilo0=1', 'ScriptSight')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-2">VIEW BEHANCE EMBED ↗</button>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Problem: Complex script metrics overwhelm writers. Process: Modular telemetry HUDs. Outcome: High conversion SaaS layout.</p>
+          <button onclick="openBehanceModal('https://www.behance.net/embed/project/252154409?ilo0=1', 'ScriptSight Case Study')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-2">VIEW BEHANCE EMBED ↗</button>
         </div>
       </div>
 
-      <!-- UI/UX 02: Bhakthi Bandhan -->
+      <!-- UI-UX: Bhakthi Bandhan -->
       <div class="v2-card v2-ui-ux rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
-        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/UI%20UX/web%20UI/bhakti%20bandhan.png', 'Bhakthi Bandhan Devotional Web UI')" data-cursor="VIEW">
+
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/UI%20UX/web%20UI/bhakti%20bandhan.png', 'Bhakthi Bandhan')" data-cursor="VIEW">
           <img src="../assets/UI%20UX/web%20UI/bhakti%20bandhan.png" alt="Bhakthi Bandhan" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
           <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">CASE STUDY · WEB</span>
         </div>
-        <div class="p-6 space-y-3">
+        <div class="p-6 space-y-2.5">
           <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Bhakthi Bandhan</h4>
-          <p class="font-mono text-xs text-[#8E8D94]">Problem: Traditional temple activities lack modern accessibility. Solution: Sacred aesthetic tokens with digital event calendars.</p>
-          <button onclick="openImageModal('../assets/UI%20UX/web%20UI/bhakti%20bandhan.png', 'Bhakthi Bandhan')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-2">VIEW SCREENS ↗</button>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Problem: Traditional temple activities lack modern accessibility. Solution: Sacred aesthetic tokens with digital event calendars.</p>
+          <button onclick="openImageModal('../assets/UI%20UX/web%20UI/bhakti%20bandhan.png', 'Bhakthi Bandhan')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">VIEW SCREENS ↗</button>
         </div>
       </div>
 
-      <!-- UI/UX 03: Wireframes & Architecture -->
+      <!-- UI-UX: UX Wireframes & Blueprints -->
       <div class="v2-card v2-ui-ux rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
-        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openBehanceModal('https://www.behance.net/embed/project/252154175?ilo0=1', 'Wireframing & UX Architecture')" data-cursor="VIEW">
-          <img src="../assets/UI%20UX/wireframes/myv%20vapes.jpg" alt="Wireframing" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openBehanceModal('https://www.behance.net/embed/project/252154175?ilo0=1', 'UX Wireframes & Blueprints')" data-cursor="VIEW">
+          <img src="../assets/UI%20UX/wireframes/myv%20vapes.jpg" alt="UX Wireframes & Blueprints" loading="lazy" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500">
           <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">UX ARCHITECTURE</span>
         </div>
-        <div class="p-6 space-y-3">
-          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">UX Wireframes &amp; Blueprints</h4>
-          <p class="font-mono text-xs text-[#8E8D94]">Information architecture, user flows, and low-fidelity prototyping before high-fidelity visual design.</p>
-          <button onclick="openBehanceModal('https://www.behance.net/embed/project/252154175?ilo0=1', 'Wireframing')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-2">VIEW BEHANCE EMBED ↗</button>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">UX Wireframes & Blueprints</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Information architecture, user flows, and low-fidelity prototyping before high-fidelity visual design.</p>
+          <button onclick="openBehanceModal('https://www.behance.net/embed/project/252154175?ilo0=1', 'UX Wireframes & Blueprints')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-2">VIEW BEHANCE EMBED ↗</button>
         </div>
       </div>
 
-      <!-- GAME 01: NEXORA -->
+      <!-- UI-UX: VitaJuice Organic Brand -->
+      <div class="v2-card v2-ui-ux rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/UI%20UX/web%20UI/vitajuice.jpg', 'VitaJuice Organic Brand')" data-cursor="VIEW">
+          <img src="../assets/UI%20UX/web%20UI/vitajuice.jpg" alt="VitaJuice Organic Brand" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">E-COMMERCE UI</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">VitaJuice Organic Brand</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Vibrant organic beverage direct-to-consumer store with interactive product customization cards.</p>
+          <button onclick="openImageModal('../assets/UI%20UX/web%20UI/vitajuice.jpg', 'VitaJuice Organic Brand')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">VIEW DESIGN ↗</button>
+        </div>
+      </div>
+
+      <!-- UI-UX: Mobile Application Suite -->
+      <div class="v2-card v2-ui-ux rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/UI%20UX/mobile%20UI/1.jpg', 'Mobile Application Suite')" data-cursor="VIEW">
+          <img src="../assets/UI%20UX/mobile%20UI/1.jpg" alt="Mobile Application Suite" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">MOBILE APP SUITE</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Mobile Application Suite</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Cross-platform mobile UI design focusing on thumbs-first ergonomics, micro-interactions, and dark mode.</p>
+          <button onclick="openImageModal('../assets/UI%20UX/mobile%20UI/1.jpg', 'Mobile Application Suite')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">VIEW MOBILE UI ↗</button>
+        </div>
+      </div>
+
+      <!-- UI-UX: AI Creative Production Architecture -->
+      <div class="v2-card v2-ui-ux rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20Creative%20Production%20Workflow.png', 'AI Creative Production Architecture')" data-cursor="VIEW">
+          <img src="../assets/AI%20Creative%20Production%20Workflow.png" alt="AI Creative Production Architecture" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">PIPELINE ARCHITECTURE</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">AI Creative Production Architecture</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">End-to-end design blueprint outlining generative AI production pipelines from prompt tokens to final delivery.</p>
+          <button onclick="openImageModal('../assets/AI%20Creative%20Production%20Workflow.png', 'AI Creative Production Architecture')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">FULL INFOGRAPHIC ↗</button>
+        </div>
+      </div>
+
+      <!-- GAME-DESIGN: NEXORA Cockpit HUD -->
       <div class="v2-card v2-game-design rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
-        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/UI%20UX/game%20UI/NEXORA.png', 'NEXORA — Cockpit HUD')" data-cursor="VIEW">
-          <img src="../assets/UI%20UX/game%20UI/NEXORA.png" alt="NEXORA" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/UI%20UX/game%20UI/NEXORA.png', 'NEXORA Cockpit HUD')" data-cursor="VIEW">
+          <img src="../assets/UI%20UX/game%20UI/NEXORA.png" alt="NEXORA Cockpit HUD" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
           <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">GAME HUD</span>
         </div>
-        <div class="p-6 space-y-3">
+        <div class="p-6 space-y-2.5">
           <h4 class="font-display font-bold text-lg text-[#F2EFE9]">NEXORA Cockpit HUD</h4>
-          <p class="font-mono text-xs text-[#8E8D94]">Concept: Futuristic anti-grav racer. Mechanics: Real-time battery depletion &amp; G-force telemetry.</p>
-          <button onclick="openImageModal('../assets/UI%20UX/game%20UI/NEXORA.png', 'NEXORA HUD')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-2">INSPECT HUD ↗</button>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Concept: Futuristic anti-grav racer. Mechanics: Real-time battery depletion & G-force telemetry HUD.</p>
+          <button onclick="openImageModal('../assets/UI%20UX/game%20UI/NEXORA.png', 'NEXORA Cockpit HUD')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">INSPECT HUD ↗</button>
         </div>
       </div>
 
-      <!-- GAME 02: Spider-Man Suit & HUD -->
+      <!-- GAME-DESIGN: Spider-Man Suit & HUD -->
       <div class="v2-card v2-game-design rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
-        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openBehanceModal('https://www.behance.net/embed/project/255055209?ilo0=1', 'Spider-Man HUD & Game UI')" data-cursor="VIEW">
-          <img src="../assets/UI%20UX/game%20UI/spiderman.png" alt="Spider-Man Game UI" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openBehanceModal('https://www.behance.net/embed/project/255055209?ilo0=1', 'Spider-Man Suit & HUD')" data-cursor="VIEW">
+          <img src="../assets/UI%20UX/game%20UI/spiderman.png" alt="Spider-Man Suit & HUD" loading="lazy" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500">
           <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">GAME UI</span>
         </div>
-        <div class="p-6 space-y-3">
-          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Spider-Man Suit &amp; HUD</h4>
-          <p class="font-mono text-xs text-[#8E8D94]">Concept: Augmented reality visor telemetry for web-shooters, threat scanning, and agility tracking.</p>
-          <button onclick="openBehanceModal('https://www.behance.net/embed/project/255055209?ilo0=1', 'Spider-Man UI')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-2">VIEW BEHANCE EMBED ↗</button>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Spider-Man Suit & HUD</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Concept: Augmented reality visor telemetry for web-shooters, threat scanning, and agility tracking.</p>
+          <button onclick="openBehanceModal('https://www.behance.net/embed/project/255055209?ilo0=1', 'Spider-Man Suit & HUD')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-2">VIEW BEHANCE EMBED ↗</button>
         </div>
       </div>
 
-      <!-- GAME 03: The Lost Temple (3D Envi) -->
+      <!-- GAME-DESIGN: The Lost Temple -->
       <div class="v2-card v2-game-design rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
-        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/UI%20UX/game%20UI/the%20lost%20temple.jpg', 'The Lost Temple 3D Level Design')" data-cursor="VIEW">
-          <img src="../assets/UI%20UX/game%20UI/the%20lost%20temple.jpg" alt="Lost Temple" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/UI%20UX/game%20UI/the%20lost%20temple.jpg', 'The Lost Temple')" data-cursor="VIEW">
+          <img src="../assets/UI%20UX/game%20UI/the%20lost%20temple.jpg" alt="The Lost Temple" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
           <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">3D LEVEL DESIGN</span>
         </div>
-        <div class="p-6 space-y-3">
+        <div class="p-6 space-y-2.5">
           <h4 class="font-display font-bold text-lg text-[#F2EFE9]">The Lost Temple</h4>
-          <p class="font-mono text-xs text-[#8E8D94]">Concept: Ancient forgotten citadel environment with waterfall cascades and volumetric lighting.</p>
-          <button onclick="openImageModal('../assets/UI%20UX/game%20UI/the%20lost%20temple.jpg', 'The Lost Temple')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-2">FULLSCREEN VIEW ↗</button>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Concept: Ancient forgotten citadel environment with waterfall cascades and volumetric lighting.</p>
+          <button onclick="openImageModal('../assets/UI%20UX/game%20UI/the%20lost%20temple.jpg', 'The Lost Temple')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">FULLSCREEN VIEW ↗</button>
         </div>
       </div>
 
-      <!-- GAME 04: AI Game Env Loops -->
+      <!-- GAME-DESIGN: Celestial Citadel -->
       <div class="v2-card v2-game-design rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
-        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openVideoModal('https://player.vimeo.com/video/1243143041', 'AI Game Environment Loop 2')" data-cursor="PLAY">
-          <img src="https://i.vimeocdn.com/video/2221585370-e66b0977b75bad339d23bc84f86c15e9a2e67675d46f0a7d3e47e48e0bcf7b0e-d_640?region=us" alt="AI Game Env Loop 2" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20&%20Film/worlds%20and%20concept%20design/env(1).jpeg', 'Celestial Citadel')" data-cursor="VIEW">
+          <img src="../assets/AI%20&%20Film/worlds%20and%20concept%20design/env(1).jpeg" alt="Celestial Citadel" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">WORLDBUILDING</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Celestial Citadel</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Towering architectural fantasy concept in cloud atmosphere with floating stone bridges.</p>
+          <button onclick="openImageModal('../assets/AI%20&%20Film/worlds%20and%20concept%20design/env(1).jpeg', 'Celestial Citadel')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">FULLSCREEN VIEW ↗</button>
+        </div>
+      </div>
+
+      <!-- GAME-DESIGN: Mythic Horizon -->
+      <div class="v2-card v2-game-design rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20&%20Film/worlds%20and%20concept%20design/con(4).jpeg', 'Mythic Horizon')" data-cursor="VIEW">
+          <img src="../assets/AI%20&%20Film/worlds%20and%20concept%20design/con(4).jpeg" alt="Mythic Horizon" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">CONCEPT ART</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Mythic Horizon</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Vast alien vista environment exploring scale, atmospheric scattering, and mystical monoliths.</p>
+          <button onclick="openImageModal('../assets/AI%20&%20Film/worlds%20and%20concept%20design/con(4).jpeg', 'Mythic Horizon')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">FULLSCREEN VIEW ↗</button>
+        </div>
+      </div>
+
+      <!-- GAME-DESIGN: Procedural 3D Environment Pass -->
+      <div class="v2-card v2-game-design rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openVideoModal('https://player.vimeo.com/video/1243143041', 'Procedural 3D Environment Pass')" data-cursor="PLAY">
+          <img src="https://i.vimeocdn.com/video/2221585370-e66b0977b75bad339d23bc84f86c15e9a2e67675d46f0a7d3e47e48e0bcf7b0e-d_640?region=us" alt="Procedural 3D Environment Pass" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
           <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">3D ENVI LOOP</span>
           <div class="absolute inset-0 flex items-center justify-center bg-black/30 group-hover:bg-transparent">
             <span class="w-10 h-10 rounded-full bg-[var(--accent)] text-[#0E0E10] flex items-center justify-center font-bold text-sm shadow-xl">▶</span>
           </div>
         </div>
-        <div class="p-6 space-y-3">
+        <div class="p-6 space-y-2.5">
           <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Procedural 3D Environment Pass</h4>
-          <p class="font-mono text-xs text-[#8E8D94]">Volumetric light rays, procedural terrain meshes, dynamic skybox lighting loops.</p>
-          <button onclick="openVideoModal('https://player.vimeo.com/video/1243143041', 'AI Game Env Loop 2')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-2">PLAY LOOP →</button>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Volumetric light rays, procedural terrain meshes, dynamic skybox lighting loops.</p>
+          <button onclick="openVideoModal('https://player.vimeo.com/video/1243143041', 'Procedural 3D Environment Pass')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-2">PLAY LOOP →</button>
         </div>
       </div>
 
-      <!-- VIDEO EDITING 01: CleanGem -->
+      <!-- VIDEO-EDITING: CleanGem Glass Cleaner -->
       <div class="v2-card v2-video-editing rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
-        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openVideoModal('https://player.vimeo.com/video/1242827116', 'CleanGem Commercial')" data-cursor="PLAY">
-          <img src="https://i.vimeocdn.com/video/2221187389-b72cc4e3c53833c58524899d82e77760b053b155594b8ddd8e65925eae7d99f5-d_640?region=us" alt="CleanGem" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openVideoModal('https://player.vimeo.com/video/1242827116', 'CleanGem Glass Cleaner')" data-cursor="PLAY">
+          <img src="https://i.vimeocdn.com/video/2221187389-b72cc4e3c53833c58524899d82e77760b053b155594b8ddd8e65925eae7d99f5-d_640?region=us" alt="CleanGem Glass Cleaner" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
           <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">COMMERCIAL</span>
           <div class="absolute inset-0 flex items-center justify-center bg-black/30 group-hover:bg-transparent">
             <span class="w-10 h-10 rounded-full bg-[var(--accent)] text-[#0E0E10] flex items-center justify-center font-bold text-sm shadow-xl">▶</span>
           </div>
         </div>
-        <div class="p-6 space-y-3">
+        <div class="p-6 space-y-2.5">
           <h4 class="font-display font-bold text-lg text-[#F2EFE9]">CleanGem Glass Cleaner</h4>
-          <p class="font-mono text-xs text-[#8E8D94]">Commercial spec edit, fluid physics simulations, luxury color correction and SFX.</p>
-          <button onclick="openVideoModal('https://player.vimeo.com/video/1242827116', 'CleanGem')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-2">PLAY WITH AUDIO →</button>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Commercial spec edit, fluid physics simulations, luxury color correction and SFX.</p>
+          <button onclick="openVideoModal('https://player.vimeo.com/video/1242827116', 'CleanGem Glass Cleaner')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-2">PLAY WITH AUDIO →</button>
         </div>
       </div>
 
-      <!-- VIDEO EDITING 02: Silver Spoon -->
+      <!-- VIDEO-EDITING: Silver Spoon -->
       <div class="v2-card v2-video-editing rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
-        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openVideoModal('https://player.vimeo.com/video/1242826703', 'Silver Spoon Title Teaser VO')" data-cursor="PLAY">
+
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openVideoModal('https://player.vimeo.com/video/1242826703', 'Silver Spoon')" data-cursor="PLAY">
           <img src="https://i.vimeocdn.com/video/2221188155-37eb415a3694295eac277c8d13bb9efe2d38453e7ede951b297c6fceb4e5e175-d_640?region=us" alt="Silver Spoon" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
           <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">TITLE TEASER</span>
           <div class="absolute inset-0 flex items-center justify-center bg-black/30 group-hover:bg-transparent">
             <span class="w-10 h-10 rounded-full bg-[var(--accent)] text-[#0E0E10] flex items-center justify-center font-bold text-sm shadow-xl">▶</span>
           </div>
         </div>
-        <div class="p-6 space-y-3">
+        <div class="p-6 space-y-2.5">
           <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Silver Spoon</h4>
-          <p class="font-mono text-xs text-[#8E8D94]">Theatrical teaser cut, dark neo-noir typography, dramatic title voiceover sync.</p>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Theatrical teaser cut, dark neo-noir typography, dramatic title voiceover sync.</p>
           <button onclick="openVideoModal('https://player.vimeo.com/video/1242826703', 'Silver Spoon')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-2">PLAY TEASER →</button>
         </div>
       </div>
 
-      <!-- VIDEO EDITING 03: Skillinduce Reel -->
+      <!-- VIDEO-EDITING: Skillinduce Reel Edit -->
       <div class="v2-card v2-video-editing rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
-        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openVideoModal('https://player.vimeo.com/video/1242823795', 'Skillinduce Social Reel Edit')" data-cursor="PLAY">
-          <img src="https://i.vimeocdn.com/video/2221179597-5e12a503fd612f0ec49ecc14384ed0817c0b8cbe60e042ec6bab1aa8fe9ff180-d_640?region=us" alt="Skillinduce Reel" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openVideoModal('https://player.vimeo.com/video/1242823795', 'Skillinduce Reel Edit')" data-cursor="PLAY">
+          <img src="https://i.vimeocdn.com/video/2221179597-5e12a503fd612f0ec49ecc14384ed0817c0b8cbe60e042ec6bab1aa8fe9ff180-d_640?region=us" alt="Skillinduce Reel Edit" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
           <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">INSTAGRAM REEL</span>
           <div class="absolute inset-0 flex items-center justify-center bg-black/30 group-hover:bg-transparent">
             <span class="w-10 h-10 rounded-full bg-[var(--accent)] text-[#0E0E10] flex items-center justify-center font-bold text-sm shadow-xl">▶</span>
           </div>
         </div>
-        <div class="p-6 space-y-3">
+        <div class="p-6 space-y-2.5">
           <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Skillinduce Reel Edit</h4>
-          <p class="font-mono text-xs text-[#8E8D94]">Short-form vertical video edit with fast kinetic captions and micro-animations.</p>
-          <button onclick="openVideoModal('https://player.vimeo.com/video/1242823795', 'Skillinduce Reel')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-2">PLAY REEL →</button>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Short-form vertical video edit with fast kinetic captions and micro-animations.</p>
+          <button onclick="openVideoModal('https://player.vimeo.com/video/1242823795', 'Skillinduce Reel Edit')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-2">PLAY REEL →</button>
+        </div>
+      </div>
+
+      <!-- VIDEO-EDITING: Mystery Popups Cut -->
+      <div class="v2-card v2-video-editing rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openVideoModal('https://player.vimeo.com/video/1242821653', 'Mystery Popups Cut')" data-cursor="PLAY">
+          <img src="https://i.vimeocdn.com/video/2221180397-f5b673ae3bb1cacccc2f6ebee43c0bfa4edef5193179d409d25e84af561e962b-d_640?region=us" alt="Mystery Popups Cut" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">COMMERCIAL SPOT</span>
+          <div class="absolute inset-0 flex items-center justify-center bg-black/30 group-hover:bg-transparent">
+            <span class="w-10 h-10 rounded-full bg-[var(--accent)] text-[#0E0E10] flex items-center justify-center font-bold text-sm shadow-xl">▶</span>
+          </div>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Mystery Popups Cut</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Pacing study, product pop timing, bass punch sound effects, and kinetic zoom transitions.</p>
+          <button onclick="openVideoModal('https://player.vimeo.com/video/1242821653', 'Mystery Popups Cut')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-2">PLAY COMMERCIAL →</button>
+        </div>
+      </div>
+
+      <!-- VIDEO-EDITING: Friendship Bands Promo -->
+      <div class="v2-card v2-video-editing rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openVideoModal('https://player.vimeo.com/video/1242821541', 'Friendship Bands Promo')" data-cursor="PLAY">
+          <img src="https://i.vimeocdn.com/video/2221179143-83529210ad9626521b192b3d50403757b5c4e9f31ed516695d14fc2e77a8c0dd-d_640?region=us" alt="Friendship Bands Promo" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">BRAND CAMPAIGN</span>
+          <div class="absolute inset-0 flex items-center justify-center bg-black/30 group-hover:bg-transparent">
+            <span class="w-10 h-10 rounded-full bg-[var(--accent)] text-[#0E0E10] flex items-center justify-center font-bold text-sm shadow-xl">▶</span>
+          </div>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Friendship Bands Promo</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Warm color grading, rhythmic cutting to music, and emotion-driven sequence pacing.</p>
+          <button onclick="openVideoModal('https://player.vimeo.com/video/1242821541', 'Friendship Bands Promo')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-2">PLAY PROMO →</button>
+        </div>
+      </div>
+
+      <!-- VIDEO-EDITING: AI Game Env Volumetric Loop -->
+      <div class="v2-card v2-video-editing rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openVideoModal('https://player.vimeo.com/video/1242818469', 'AI Game Env Volumetric Loop')" data-cursor="PLAY">
+          <img src="https://i.vimeocdn.com/video/2221586415-38b4d825c8ce6d6911677332f14371fa79e9559c63ce5d72f23ea3e44ce10e05-d_640?region=us" alt="AI Game Env Volumetric Loop" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">ATMOSPHERIC LOOP</span>
+          <div class="absolute inset-0 flex items-center justify-center bg-black/30 group-hover:bg-transparent">
+            <span class="w-10 h-10 rounded-full bg-[var(--accent)] text-[#0E0E10] flex items-center justify-center font-bold text-sm shadow-xl">▶</span>
+          </div>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">AI Game Env Volumetric Loop</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Seamless atmospheric camera loop editing with ethereal reverb and continuous particle motion.</p>
+          <button onclick="openVideoModal('https://player.vimeo.com/video/1242818469', 'AI Game Env Volumetric Loop')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-2">PLAY LOOP →</button>
         </div>
       </div>
 
     </div>
-
-
 
   </section>
 
@@ -2342,13 +2680,13 @@
     // 2. Scroll to Discipline from Expanding Panels
     function scrollToDiscipline(disciplineKey) {
       filterV2Work(disciplineKey);
-      const target = document.getElementById('work-archive');
+      const target = document.getElementById('works') || document.getElementById('work-archive');
       if (target) {
         target.scrollIntoView({ behavior: 'smooth' });
       }
     }
 
-    // 3. Filter Discipline Work Archive
+    // 3. Filter Discipline Works Gallery
     function filterV2Work(category) {
       document.querySelectorAll('.v2-filter-btn').forEach(btn => {
         btn.classList.remove('bg-[var(--accent)]', 'text-[#0E0E10]', 'font-bold');
