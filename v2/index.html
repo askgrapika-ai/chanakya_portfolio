@@ -1790,7 +1790,7 @@
   </section>
 
     <!-- ======================================================== -->
-  <!-- 05. DISCIPLINE WORKS GALLERY (Complete 38 Projects)       -->
+  <!-- 05. DISCIPLINE WORKS GALLERY (Complete 66 Projects)       -->
   <!-- ======================================================== -->
   <section id="works" class="py-24 px-6 sm:px-12 max-w-[1800px] mx-auto border-t border-[#232328]">
     
@@ -1800,15 +1800,27 @@
         <h2 class="text-3xl sm:text-6xl font-display font-extrabold text-[#F2EFE9] tracking-tight mt-1">ALL WORKS</h2>
       </div>
 
-      <!-- Filter Buttons matching the 5 Disciplines -->
+      <!-- Filter Buttons matching the Disciplines -->
       <div class="flex flex-wrap gap-2 font-mono text-xs">
-        <button onclick="filterV2Work('all')" id="v2btn-all" class="v2-filter-btn px-4 py-2 rounded-full bg-[var(--accent)] text-[#0E0E10] font-bold transition-all">ALL (38)</button>
+        <button onclick="filterV2Work('all')" id="v2btn-all" class="v2-filter-btn px-4 py-2 rounded-full bg-[var(--accent)] text-[#0E0E10] font-bold transition-all">ALL (66)</button>
         <button onclick="filterV2Work('ai-film')" id="v2btn-ai-film" class="v2-filter-btn px-4 py-2 rounded-full bg-[#151518] text-[#8E8D94] hover:text-[#F2EFE9] border border-[#232328] transition-all">AI FILM (12)</button>
+        <button onclick="filterV2Work('ai-game-art')" id="v2btn-ai-game-art" class="v2-filter-btn px-4 py-2 rounded-full bg-[#151518] text-[#8E8D94] hover:text-[#F2EFE9] border border-[#232328] transition-all">AI GAME ART (28)</button>
         <button onclick="filterV2Work('graphic-design')" id="v2btn-graphic-design" class="v2-filter-btn px-4 py-2 rounded-full bg-[#151518] text-[#8E8D94] hover:text-[#F2EFE9] border border-[#232328] transition-all">GRAPHIC (8)</button>
         <button onclick="filterV2Work('ui-ux')" id="v2btn-ui-ux" class="v2-filter-btn px-4 py-2 rounded-full bg-[#151518] text-[#8E8D94] hover:text-[#F2EFE9] border border-[#232328] transition-all">UI / UX (6)</button>
         <button onclick="filterV2Work('game-design')" id="v2btn-game-design" class="v2-filter-btn px-4 py-2 rounded-full bg-[#151518] text-[#8E8D94] hover:text-[#F2EFE9] border border-[#232328] transition-all">GAME DESIGN (6)</button>
         <button onclick="filterV2Work('video-editing')" id="v2btn-video-editing" class="v2-filter-btn px-4 py-2 rounded-full bg-[#151518] text-[#8E8D94] hover:text-[#F2EFE9] border border-[#232328] transition-all">VIDEO EDITING (6)</button>
       </div>
+    </div>
+
+    <!-- AI Game Art Topic Sub-Filter Bar (5 Folder Topics) -->
+    <div id="ai-game-art-topics" class="hidden flex-wrap items-center gap-2 pb-8 pt-1 border-b border-[#232328]/60 mb-6 font-mono text-[11px]">
+      <span class="text-[#8E8D94] mr-2 uppercase tracking-wider">TOPICS:</span>
+      <button onclick="filterGameArtTopic('all')" id="topicbtn-all" class="topic-filter-btn px-3.5 py-1.5 rounded-full bg-[#F2EFE9] text-[#0E0E10] font-bold transition-all">ALL TOPICS (28)</button>
+      <button onclick="filterGameArtTopic('character-design')" id="topicbtn-character-design" class="topic-filter-btn px-3.5 py-1.5 rounded-full bg-[#151518] text-[#8E8D94] hover:text-[#F2EFE9] border border-[#232328] transition-all">CHARACTER DESIGN (11)</button>
+      <button onclick="filterGameArtTopic('asset-collection')" id="topicbtn-asset-collection" class="topic-filter-btn px-3.5 py-1.5 rounded-full bg-[#151518] text-[#8E8D94] hover:text-[#F2EFE9] border border-[#232328] transition-all">ASSET COLLECTION (6)</button>
+      <button onclick="filterGameArtTopic('game-key-art')" id="topicbtn-game-key-art" class="topic-filter-btn px-3.5 py-1.5 rounded-full bg-[#151518] text-[#8E8D94] hover:text-[#F2EFE9] border border-[#232328] transition-all">GAME KEY ART (5)</button>
+      <button onclick="filterGameArtTopic('casual-game-icons')" id="topicbtn-casual-game-icons" class="topic-filter-btn px-3.5 py-1.5 rounded-full bg-[#151518] text-[#8E8D94] hover:text-[#F2EFE9] border border-[#232328] transition-all">CASUAL GAME ICON DES (3)</button>
+      <button onclick="filterGameArtTopic('seasonal-artwork')" id="topicbtn-seasonal-artwork" class="topic-filter-btn px-3.5 py-1.5 rounded-full bg-[#151518] text-[#8E8D94] hover:text-[#F2EFE9] border border-[#232328] transition-all">SEASONAL ARTWORK (3)</button>
     </div>
 
     <!-- The Tailored Projects Grid -->
@@ -1919,56 +1931,56 @@
       <!-- AI-FILM: Samurai 2K Design Sheet -->
       <div class="v2-card v2-ai-film rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
 
-        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20&%20Film/Character%20design/Samurai_character_design_sheet_2K_20261008175008.jpg', 'Samurai 2K Design Sheet')" data-cursor="VIEW">
-          <img src="../assets/AI%20&%20Film/Character%20design/Samurai_character_design_sheet_2K_20261008175008.jpg" alt="Samurai 2K Design Sheet" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20&%20Film/hero%20shots/Man_fighting_in_parking_structure_2K_20261008181244.jpg', 'Parking Structure Action Keyframe')" data-cursor="VIEW">
+          <img src="../assets/AI%20&%20Film/hero%20shots/Man_fighting_in_parking_structure_2K_20261008181244.jpg" alt="Parking Structure Action Keyframe" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
           <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">CHARACTER DESIGN</span>
         </div>
         <div class="p-6 space-y-2.5">
-          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Samurai 2K Design Sheet</h4>
-          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Master character turnaround sheet maintaining anatomical tokens, armor fidelity, and fabric texture.</p>
-          <button onclick="openImageModal('../assets/AI%20&%20Film/Character%20design/Samurai_character_design_sheet_2K_20261008175008.jpg', 'Samurai 2K Design Sheet')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">INSPECT DESIGN ↗</button>
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Parking Structure Combat Shot</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">2K cinematic hero frame exploring harsh fluorescent lighting, concrete depth, and action choreography.</p>
+          <button onclick="openImageModal('../assets/AI%20&%20Film/hero%20shots/Man_fighting_in_parking_structure_2K_20261008181244.jpg', 'Parking Structure Action Keyframe')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">INSPECT DESIGN ↗</button>
         </div>
       </div>
 
       <!-- AI-FILM: Katana Dynamic Strike -->
       <div class="v2-card v2-ai-film rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
 
-        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20&%20Film/Character%20design/Samurai_performing_katana_strike_2K_20261008181238.jpg', 'Katana Dynamic Strike')" data-cursor="VIEW">
-          <img src="../assets/AI%20&%20Film/Character%20design/Samurai_performing_katana_strike_2K_20261008181238.jpg" alt="Katana Dynamic Strike" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20&%20Film/hero%20shots/Samurai_performing_katana_strike_2K_20261008181238.jpg', 'Katana Dynamic Strike')" data-cursor="VIEW">
+          <img src="../assets/AI%20&%20Film/hero%20shots/Samurai_performing_katana_strike_2K_20261008181238.jpg" alt="Katana Dynamic Strike" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
           <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">COMBAT DYNAMICS</span>
         </div>
         <div class="p-6 space-y-2.5">
           <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Katana Dynamic Strike</h4>
           <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Dynamic kinematic combat keyframe capturing blade trajectory, motion blur, and particle sparks.</p>
-          <button onclick="openImageModal('../assets/AI%20&%20Film/Character%20design/Samurai_performing_katana_strike_2K_20261008181238.jpg', 'Katana Dynamic Strike')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">FULLSCREEN VIEW ↗</button>
+          <button onclick="openImageModal('../assets/AI%20&%20Film/hero%20shots/Samurai_performing_katana_strike_2K_20261008181238.jpg', 'Katana Dynamic Strike')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">FULLSCREEN VIEW ↗</button>
         </div>
       </div>
 
       <!-- AI-FILM: Samurai & Yakuza Clash -->
       <div class="v2-card v2-ai-film rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
 
-        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20&%20Film/Character%20design/Samurai_and_yakuza_sword_clash_2K_20261008181815.jpg', 'Samurai & Yakuza Clash')" data-cursor="VIEW">
-          <img src="../assets/AI%20&%20Film/Character%20design/Samurai_and_yakuza_sword_clash_2K_20261008181815.jpg" alt="Samurai & Yakuza Clash" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20&%20Film/hero%20shots/Samurai_and_yakuza_sword_clash_2K_20261008181815.jpg', 'Samurai & Yakuza Clash')" data-cursor="VIEW">
+          <img src="../assets/AI%20&%20Film/hero%20shots/Samurai_and_yakuza_sword_clash_2K_20261008181815.jpg" alt="Samurai & Yakuza Clash" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
           <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">CINEMATIC KEYFRAME</span>
         </div>
         <div class="p-6 space-y-2.5">
           <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Samurai & Yakuza Clash</h4>
           <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Dual-character dramatic tension keyframe in rain-drenched neon alleyway composition.</p>
-          <button onclick="openImageModal('../assets/AI%20&%20Film/Character%20design/Samurai_and_yakuza_sword_clash_2K_20261008181815.jpg', 'Samurai & Yakuza Clash')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">FULLSCREEN VIEW ↗</button>
+          <button onclick="openImageModal('../assets/AI%20&%20Film/hero%20shots/Samurai_and_yakuza_sword_clash_2K_20261008181815.jpg', 'Samurai & Yakuza Clash')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">FULLSCREEN VIEW ↗</button>
         </div>
       </div>
 
       <!-- AI-FILM: Character 360° Turnaround -->
       <div class="v2-card v2-ai-film rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
 
-        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20&%20Film/Character%20design/turnaround.jpeg', 'Character 360° Turnaround')" data-cursor="VIEW">
-          <img src="../assets/AI%20&%20Film/Character%20design/turnaround.jpeg" alt="Character 360° Turnaround" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="relative h-60 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20&%20Film/storyboards/Ultra-realistic_cinematic_storyboard_sheet_for_202605051956.jpeg', 'Ultra-Realistic Storyboard Sheet')" data-cursor="VIEW">
+          <img src="../assets/AI%20&%20Film/storyboards/Ultra-realistic_cinematic_storyboard_sheet_for_202605051956.jpeg" alt="Ultra-Realistic Storyboard Sheet" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
           <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10] border border-[#232328] text-[var(--accent)]">3D PREVIS</span>
         </div>
         <div class="p-6 space-y-2.5">
-          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Character 360° Turnaround</h4>
-          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Multi-angle orthographic model turnaround for 3D topology reference and costume design.</p>
-          <button onclick="openImageModal('../assets/AI%20&%20Film/Character%20design/turnaround.jpeg', 'Character 360° Turnaround')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">INSPECT TURNAROUND ↗</button>
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Ultra-Realistic Film Storyboard</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Shot-by-shot photorealistic pre-visualization board locking lens focal lengths and lighting continuity.</p>
+          <button onclick="openImageModal('../assets/AI%20&%20Film/storyboards/Ultra-realistic_cinematic_storyboard_sheet_for_202605051956.jpeg', 'Ultra-Realistic Storyboard Sheet')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">INSPECT TURNAROUND ↗</button>
         </div>
       </div>
 
@@ -1997,6 +2009,433 @@
           <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Luxury Jewellery Commercial</h4>
           <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Director storyboard for luxury jewellery brand spec commercial with lighting notes and pacing.</p>
           <button onclick="openImageModal('../assets/AI%20&%20Film/storyboards/jewellery%20storyboard.jpeg', 'Luxury Jewellery Commercial')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">INSPECT BOARD ↗</button>
+        </div>
+      </div>
+
+      <!-- AI-GAME-ART (CHARACTER PAIR): Aaron -->
+      <div data-topic="character-design" class="v2-card v2-ai-game-art rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+        <div class="relative h-64 bg-[#0E0E10] cursor-pointer overflow-hidden flex gap-0.5" onclick="openCharacterPairModal('../assets/AI%20game%20art/Character%20design/aaron.png', '../assets/AI%20game%20art/Character%20design/aaron%20full%20sheet.png', 'Aaron')" data-cursor="PAIR">
+          <div class="relative w-[38%] h-full overflow-hidden bg-black">
+            <img src="../assets/AI%20game%20art/Character%20design/aaron.png" alt="Aaron Character" loading="lazy" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute bottom-2 left-2 font-mono text-[8px] px-2 py-0.5 rounded bg-[#0E0E10]/90 border border-[#232328] text-[#F2EFE9]">CHARACTER</span>
+          </div>
+          <div class="relative w-[62%] h-full overflow-hidden bg-black">
+            <img src="../assets/AI%20game%20art/Character%20design/aaron%20full%20sheet.png" alt="Aaron Full Sheet" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute bottom-2 right-2 font-mono text-[8px] px-2 py-0.5 rounded bg-[#0E0E10]/90 border border-[#232328] text-[var(--accent)]">FULL SHEET</span>
+          </div>
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10]/95 border border-[#232328] text-[var(--accent)] z-10">CHARACTER DESIGN · PAIR</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Aaron — Character &amp; Sheet</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Stylized character portrait paired with orthographic turnaround, expressions, and prop exploration sheet.</p>
+          <button onclick="openCharacterPairModal('../assets/AI%20game%20art/Character%20design/aaron.png', '../assets/AI%20game%20art/Character%20design/aaron%20full%20sheet.png', 'Aaron')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">VIEW CHARACTER &amp; SHEET ↗</button>
+        </div>
+      </div>
+
+      <!-- AI-GAME-ART (CHARACTER PAIR): Anaya -->
+      <div data-topic="character-design" class="v2-card v2-ai-game-art rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+        <div class="relative h-64 bg-[#0E0E10] cursor-pointer overflow-hidden flex gap-0.5" onclick="openCharacterPairModal('../assets/AI%20game%20art/Character%20design/anaya.jpg', '../assets/AI%20game%20art/Character%20design/anaya%20full%20sheet.jpg', 'Anaya')" data-cursor="PAIR">
+          <div class="relative w-[38%] h-full overflow-hidden bg-black">
+            <img src="../assets/AI%20game%20art/Character%20design/anaya.jpg" alt="Anaya Character" loading="lazy" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute bottom-2 left-2 font-mono text-[8px] px-2 py-0.5 rounded bg-[#0E0E10]/90 border border-[#232328] text-[#F2EFE9]">CHARACTER</span>
+          </div>
+          <div class="relative w-[62%] h-full overflow-hidden bg-black">
+            <img src="../assets/AI%20game%20art/Character%20design/anaya%20full%20sheet.jpg" alt="Anaya Full Sheet" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute bottom-2 right-2 font-mono text-[8px] px-2 py-0.5 rounded bg-[#0E0E10]/90 border border-[#232328] text-[var(--accent)]">FULL SHEET</span>
+          </div>
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10]/95 border border-[#232328] text-[var(--accent)] z-10">CHARACTER DESIGN · PAIR</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Anaya — Character &amp; Sheet</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Heroine character render paired with full costume details, poses, and silhouette breakdown sheet.</p>
+          <button onclick="openCharacterPairModal('../assets/AI%20game%20art/Character%20design/anaya.jpg', '../assets/AI%20game%20art/Character%20design/anaya%20full%20sheet.jpg', 'Anaya')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">VIEW CHARACTER &amp; SHEET ↗</button>
+        </div>
+      </div>
+
+      <!-- AI-GAME-ART (CHARACTER PAIR): Elden -->
+      <div data-topic="character-design" class="v2-card v2-ai-game-art rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+        <div class="relative h-64 bg-[#0E0E10] cursor-pointer overflow-hidden flex gap-0.5" onclick="openCharacterPairModal('../assets/AI%20game%20art/Character%20design/elden.jpg', '../assets/AI%20game%20art/Character%20design/elden%20full%20sheet.jpg', 'Elden')" data-cursor="PAIR">
+          <div class="relative w-[38%] h-full overflow-hidden bg-black">
+            <img src="../assets/AI%20game%20art/Character%20design/elden.jpg" alt="Elden Character" loading="lazy" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute bottom-2 left-2 font-mono text-[8px] px-2 py-0.5 rounded bg-[#0E0E10]/90 border border-[#232328] text-[#F2EFE9]">CHARACTER</span>
+          </div>
+          <div class="relative w-[62%] h-full overflow-hidden bg-black">
+            <img src="../assets/AI%20game%20art/Character%20design/elden%20full%20sheet.jpg" alt="Elden Full Sheet" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute bottom-2 right-2 font-mono text-[8px] px-2 py-0.5 rounded bg-[#0E0E10]/90 border border-[#232328] text-[var(--accent)]">FULL SHEET</span>
+          </div>
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10]/95 border border-[#232328] text-[var(--accent)] z-10">CHARACTER DESIGN · PAIR</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Elden — Character &amp; Sheet</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Adventure protagonist portrait matched with full multi-angle character design and gear sheet.</p>
+          <button onclick="openCharacterPairModal('../assets/AI%20game%20art/Character%20design/elden.jpg', '../assets/AI%20game%20art/Character%20design/elden%20full%20sheet.jpg', 'Elden')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">VIEW CHARACTER &amp; SHEET ↗</button>
+        </div>
+      </div>
+
+      <!-- AI-GAME-ART (CHARACTER PAIR): Elena -->
+      <div data-topic="character-design" class="v2-card v2-ai-game-art rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+        <div class="relative h-64 bg-[#0E0E10] cursor-pointer overflow-hidden flex gap-0.5" onclick="openCharacterPairModal('../assets/AI%20game%20art/Character%20design/elena.png', '../assets/AI%20game%20art/Character%20design/elena%20full%20sheet.png', 'Elena')" data-cursor="PAIR">
+          <div class="relative w-[38%] h-full overflow-hidden bg-black">
+            <img src="../assets/AI%20game%20art/Character%20design/elena.png" alt="Elena Character" loading="lazy" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute bottom-2 left-2 font-mono text-[8px] px-2 py-0.5 rounded bg-[#0E0E10]/90 border border-[#232328] text-[#F2EFE9]">CHARACTER</span>
+          </div>
+          <div class="relative w-[62%] h-full overflow-hidden bg-black">
+            <img src="../assets/AI%20game%20art/Character%20design/elena%20full%20sheet.png" alt="Elena Full Sheet" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute bottom-2 right-2 font-mono text-[8px] px-2 py-0.5 rounded bg-[#0E0E10]/90 border border-[#232328] text-[var(--accent)]">FULL SHEET</span>
+          </div>
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10]/95 border border-[#232328] text-[var(--accent)] z-10">CHARACTER DESIGN · PAIR</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Elena — Character &amp; Sheet</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Wilderness explorer final character render paired with full design sheet and equipment study.</p>
+          <button onclick="openCharacterPairModal('../assets/AI%20game%20art/Character%20design/elena.png', '../assets/AI%20game%20art/Character%20design/elena%20full%20sheet.png', 'Elena')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">VIEW CHARACTER &amp; SHEET ↗</button>
+        </div>
+      </div>
+
+      <!-- AI-GAME-ART (CHARACTER PAIR): Kairo -->
+      <div data-topic="character-design" class="v2-card v2-ai-game-art rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+        <div class="relative h-64 bg-[#0E0E10] cursor-pointer overflow-hidden flex gap-0.5" onclick="openCharacterPairModal('../assets/AI%20game%20art/Character%20design/kairo.jpg', '../assets/AI%20game%20art/Character%20design/kairo%20full%20sheet.jpg', 'Kairo')" data-cursor="PAIR">
+          <div class="relative w-[38%] h-full overflow-hidden bg-black">
+            <img src="../assets/AI%20game%20art/Character%20design/kairo.jpg" alt="Kairo Character" loading="lazy" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute bottom-2 left-2 font-mono text-[8px] px-2 py-0.5 rounded bg-[#0E0E10]/90 border border-[#232328] text-[#F2EFE9]">CHARACTER</span>
+          </div>
+          <div class="relative w-[62%] h-full overflow-hidden bg-black">
+            <img src="../assets/AI%20game%20art/Character%20design/kairo%20full%20sheet.jpg" alt="Kairo Full Sheet" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute bottom-2 right-2 font-mono text-[8px] px-2 py-0.5 rounded bg-[#0E0E10]/90 border border-[#232328] text-[var(--accent)]">FULL SHEET</span>
+          </div>
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10]/95 border border-[#232328] text-[var(--accent)] z-10">CHARACTER DESIGN · PAIR</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Kairo — Character &amp; Sheet</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Sci-fi/action character visual paired with full expression grid, turnaround, and outfit sheet.</p>
+          <button onclick="openCharacterPairModal('../assets/AI%20game%20art/Character%20design/kairo.jpg', '../assets/AI%20game%20art/Character%20design/kairo%20full%20sheet.jpg', 'Kairo')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">VIEW CHARACTER &amp; SHEET ↗</button>
+        </div>
+      </div>
+
+      <!-- AI-GAME-ART (CHARACTER PAIR): Leo -->
+      <div data-topic="character-design" class="v2-card v2-ai-game-art rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+        <div class="relative h-64 bg-[#0E0E10] cursor-pointer overflow-hidden flex gap-0.5" onclick="openCharacterPairModal('../assets/AI%20game%20art/Character%20design/Leo.jpeg', '../assets/AI%20game%20art/Character%20design/leo%20full%20sheet.jpeg', 'Leo')" data-cursor="PAIR">
+          <div class="relative w-[38%] h-full overflow-hidden bg-black">
+            <img src="../assets/AI%20game%20art/Character%20design/Leo.jpeg" alt="Leo Character" loading="lazy" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute bottom-2 left-2 font-mono text-[8px] px-2 py-0.5 rounded bg-[#0E0E10]/90 border border-[#232328] text-[#F2EFE9]">CHARACTER</span>
+          </div>
+          <div class="relative w-[62%] h-full overflow-hidden bg-black">
+            <img src="../assets/AI%20game%20art/Character%20design/leo%20full%20sheet.jpeg" alt="Leo Full Sheet" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute bottom-2 right-2 font-mono text-[8px] px-2 py-0.5 rounded bg-[#0E0E10]/90 border border-[#232328] text-[var(--accent)]">FULL SHEET</span>
+          </div>
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10]/95 border border-[#232328] text-[var(--accent)] z-10">CHARACTER DESIGN · PAIR</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Leo — Character &amp; Sheet</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Stylized hero render paired with complete turnaround angles and action pose reference sheet.</p>
+          <button onclick="openCharacterPairModal('../assets/AI%20game%20art/Character%20design/Leo.jpeg', '../assets/AI%20game%20art/Character%20design/leo%20full%20sheet.jpeg', 'Leo')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">VIEW CHARACTER &amp; SHEET ↗</button>
+        </div>
+      </div>
+
+      <!-- AI-GAME-ART (CHARACTER PAIR): Mira -->
+      <div data-topic="character-design" class="v2-card v2-ai-game-art rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+        <div class="relative h-64 bg-[#0E0E10] cursor-pointer overflow-hidden flex gap-0.5" onclick="openCharacterPairModal('../assets/AI%20game%20art/Character%20design/mira.jpg', '../assets/AI%20game%20art/Character%20design/mira%20full%20sheet.jpg', 'Mira')" data-cursor="PAIR">
+          <div class="relative w-[38%] h-full overflow-hidden bg-black">
+            <img src="../assets/AI%20game%20art/Character%20design/mira.jpg" alt="Mira Character" loading="lazy" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute bottom-2 left-2 font-mono text-[8px] px-2 py-0.5 rounded bg-[#0E0E10]/90 border border-[#232328] text-[#F2EFE9]">CHARACTER</span>
+          </div>
+          <div class="relative w-[62%] h-full overflow-hidden bg-black">
+            <img src="../assets/AI%20game%20art/Character%20design/mira%20full%20sheet.jpg" alt="Mira Full Sheet" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute bottom-2 right-2 font-mono text-[8px] px-2 py-0.5 rounded bg-[#0E0E10]/90 border border-[#232328] text-[var(--accent)]">FULL SHEET</span>
+          </div>
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10]/95 border border-[#232328] text-[var(--accent)] z-10">CHARACTER DESIGN · PAIR</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Mira — Character &amp; Sheet</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Character portrait render matched with full production sheet showing views, palette, and accessories.</p>
+          <button onclick="openCharacterPairModal('../assets/AI%20game%20art/Character%20design/mira.jpg', '../assets/AI%20game%20art/Character%20design/mira%20full%20sheet.jpg', 'Mira')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">VIEW CHARACTER &amp; SHEET ↗</button>
+        </div>
+      </div>
+
+      <!-- AI-GAME-ART (CHARACTER PAIR): Mother Penguin -->
+      <div data-topic="character-design" class="v2-card v2-ai-game-art rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+        <div class="relative h-64 bg-[#0E0E10] cursor-pointer overflow-hidden flex gap-0.5" onclick="openCharacterPairModal('../assets/AI%20game%20art/Character%20design/mother%20penguin.jpeg', '../assets/AI%20game%20art/Character%20design/mother%20penguin%20sheet.jpeg', 'Mother Penguin')" data-cursor="PAIR">
+          <div class="relative w-[38%] h-full overflow-hidden bg-black">
+            <img src="../assets/AI%20game%20art/Character%20design/mother%20penguin.jpeg" alt="Mother Penguin Character" loading="lazy" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute bottom-2 left-2 font-mono text-[8px] px-2 py-0.5 rounded bg-[#0E0E10]/90 border border-[#232328] text-[#F2EFE9]">CHARACTER</span>
+          </div>
+          <div class="relative w-[62%] h-full overflow-hidden bg-black">
+            <img src="../assets/AI%20game%20art/Character%20design/mother%20penguin%20sheet.jpeg" alt="Mother Penguin Full Sheet" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute bottom-2 right-2 font-mono text-[8px] px-2 py-0.5 rounded bg-[#0E0E10]/90 border border-[#232328] text-[var(--accent)]">FULL SHEET</span>
+          </div>
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10]/95 border border-[#232328] text-[var(--accent)] z-10">CHARACTER DESIGN · PAIR</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Mother Penguin — Character &amp; Sheet</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Stylized creature companion render paired with full anatomy, posture, and expression sheet.</p>
+          <button onclick="openCharacterPairModal('../assets/AI%20game%20art/Character%20design/mother%20penguin.jpeg', '../assets/AI%20game%20art/Character%20design/mother%20penguin%20sheet.jpeg', 'Mother Penguin')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">VIEW CHARACTER &amp; SHEET ↗</button>
+        </div>
+      </div>
+
+      <!-- AI-GAME-ART (CHARACTER PAIR): Twinkle -->
+      <div data-topic="character-design" class="v2-card v2-ai-game-art rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+        <div class="relative h-64 bg-[#0E0E10] cursor-pointer overflow-hidden flex gap-0.5" onclick="openCharacterPairModal('../assets/AI%20game%20art/Character%20design/twinkle.jpeg', '../assets/AI%20game%20art/Character%20design/Twinkle%20full%20sheet.jpeg', 'Twinkle')" data-cursor="PAIR">
+          <div class="relative w-[38%] h-full overflow-hidden bg-black">
+            <img src="../assets/AI%20game%20art/Character%20design/twinkle.jpeg" alt="Twinkle Character" loading="lazy" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute bottom-2 left-2 font-mono text-[8px] px-2 py-0.5 rounded bg-[#0E0E10]/90 border border-[#232328] text-[#F2EFE9]">CHARACTER</span>
+          </div>
+          <div class="relative w-[62%] h-full overflow-hidden bg-black">
+            <img src="../assets/AI%20game%20art/Character%20design/Twinkle%20full%20sheet.jpeg" alt="Twinkle Full Sheet" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute bottom-2 right-2 font-mono text-[8px] px-2 py-0.5 rounded bg-[#0E0E10]/90 border border-[#232328] text-[var(--accent)]">FULL SHEET</span>
+          </div>
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10]/95 border border-[#232328] text-[var(--accent)] z-10">CHARACTER DESIGN · PAIR</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Twinkle — Character &amp; Sheet</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Whimsical mascot character illustration paired with full multi-pose concept sheet.</p>
+          <button onclick="openCharacterPairModal('../assets/AI%20game%20art/Character%20design/twinkle.jpeg', '../assets/AI%20game%20art/Character%20design/Twinkle%20full%20sheet.jpeg', 'Twinkle')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">VIEW CHARACTER &amp; SHEET ↗</button>
+        </div>
+      </div>
+
+      <!-- AI-GAME-ART (CHARACTER-DESIGN): Remei — Character Sheet -->
+      <div data-topic="character-design" class="v2-card v2-ai-game-art rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+        <div class="relative h-64 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20game%20art/Character%20design/remei.jpg', 'Remei — Character Sheet')" data-cursor="VIEW">
+          <img src="../assets/AI%20game%20art/Character%20design/remei.jpg" alt="Remei — Character Sheet" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10]/95 border border-[#232328] text-[var(--accent)]">CHARACTER DESIGN</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Remei — Character Sheet</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Full stylized character concept sheet exploring silhouette, costume layering, and pose studies.</p>
+          <button onclick="openImageModal('../assets/AI%20game%20art/Character%20design/remei.jpg', 'Remei — Character Sheet')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">INSPECT SHEET ↗</button>
+        </div>
+      </div>
+
+      <!-- AI-GAME-ART (CHARACTER-DESIGN): Samurai — Character Sheet -->
+      <div data-topic="character-design" class="v2-card v2-ai-game-art rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+        <div class="relative h-64 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20game%20art/Character%20design/samurai.jpg', 'Samurai — Character Sheet')" data-cursor="VIEW">
+          <img src="../assets/AI%20game%20art/Character%20design/samurai.jpg" alt="Samurai — Character Sheet" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10]/95 border border-[#232328] text-[var(--accent)]">CHARACTER DESIGN</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Samurai — Character Sheet</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Armored warrior 2K design sheet detailing helmet crests, katana rigging, and cloth flow.</p>
+          <button onclick="openImageModal('../assets/AI%20game%20art/Character%20design/samurai.jpg', 'Samurai — Character Sheet')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">INSPECT SHEET ↗</button>
+        </div>
+      </div>
+
+      <!-- AI-GAME-ART (ASSET-COLLECTION): Cozy Garden Props -->
+      <div data-topic="asset-collection" class="v2-card v2-ai-game-art rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+        <div class="relative h-64 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20game%20art/asset%20collection/cozy%20garden%20props.jpg', 'Cozy Garden Props')" data-cursor="VIEW">
+          <img src="../assets/AI%20game%20art/asset%20collection/cozy%20garden%20props.jpg" alt="Cozy Garden Props" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10]/95 border border-[#232328] text-[var(--accent)]">ASSET COLLECTION</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Cozy Garden Props</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Stylized botanical planters, garden lanterns, benches, and cozy world props asset pack.</p>
+          <button onclick="openImageModal('../assets/AI%20game%20art/asset%20collection/cozy%20garden%20props.jpg', 'Cozy Garden Props')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">INSPECT ASSETS ↗</button>
+        </div>
+      </div>
+
+      <!-- AI-GAME-ART (ASSET-COLLECTION): Fantasy Adventure Props -->
+      <div data-topic="asset-collection" class="v2-card v2-ai-game-art rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+        <div class="relative h-64 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20game%20art/asset%20collection/fantasy%20adventure%20props.jpg', 'Fantasy Adventure Props')" data-cursor="VIEW">
+          <img src="../assets/AI%20game%20art/asset%20collection/fantasy%20adventure%20props.jpg" alt="Fantasy Adventure Props" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10]/95 border border-[#232328] text-[var(--accent)]">ASSET COLLECTION</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Fantasy Adventure Props</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Treasure chests, arcane relics, potions, and quest items styled for RPG environments.</p>
+          <button onclick="openImageModal('../assets/AI%20game%20art/asset%20collection/fantasy%20adventure%20props.jpg', 'Fantasy Adventure Props')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">INSPECT ASSETS ↗</button>
+        </div>
+      </div>
+
+      <!-- AI-GAME-ART (ASSET-COLLECTION): Farming Props -->
+      <div data-topic="asset-collection" class="v2-card v2-ai-game-art rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+        <div class="relative h-64 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20game%20art/asset%20collection/farming%20props.jpg', 'Farming Props')" data-cursor="VIEW">
+          <img src="../assets/AI%20game%20art/asset%20collection/farming%20props.jpg" alt="Farming Props" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10]/95 border border-[#232328] text-[var(--accent)]">ASSET COLLECTION</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Farming Props</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Hand-crafted barn tools, crates, harvest baskets, and rural simulation prop collection.</p>
+          <button onclick="openImageModal('../assets/AI%20game%20art/asset%20collection/farming%20props.jpg', 'Farming Props')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">INSPECT ASSETS ↗</button>
+        </div>
+      </div>
+
+      <!-- AI-GAME-ART (ASSET-COLLECTION): Medieval Props -->
+      <div data-topic="asset-collection" class="v2-card v2-ai-game-art rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+        <div class="relative h-64 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20game%20art/asset%20collection/medival%20props.jpg', 'Medieval Props')" data-cursor="VIEW">
+          <img src="../assets/AI%20game%20art/asset%20collection/medival%20props.jpg" alt="Medieval Props" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10]/95 border border-[#232328] text-[var(--accent)]">ASSET COLLECTION</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Medieval Props</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Forageable weaponry, shields, wooden barrels, and castle courtyard environmental assets.</p>
+          <button onclick="openImageModal('../assets/AI%20game%20art/asset%20collection/medival%20props.jpg', 'Medieval Props')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">INSPECT ASSETS ↗</button>
+        </div>
+      </div>
+
+      <!-- AI-GAME-ART (ASSET-COLLECTION): Racing Props -->
+      <div data-topic="asset-collection" class="v2-card v2-ai-game-art rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+        <div class="relative h-64 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20game%20art/asset%20collection/racing%20props.jpg', 'Racing Props')" data-cursor="VIEW">
+          <img src="../assets/AI%20game%20art/asset%20collection/racing%20props.jpg" alt="Racing Props" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10]/95 border border-[#232328] text-[var(--accent)]">ASSET COLLECTION</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Racing Props</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Track barriers, nitro canisters, pit-stop rigs, and high-speed arcade trackside props.</p>
+          <button onclick="openImageModal('../assets/AI%20game%20art/asset%20collection/racing%20props.jpg', 'Racing Props')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">INSPECT ASSETS ↗</button>
+        </div>
+      </div>
+
+      <!-- AI-GAME-ART (ASSET-COLLECTION): Sci-Fi Props -->
+      <div data-topic="asset-collection" class="v2-card v2-ai-game-art rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+        <div class="relative h-64 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20game%20art/asset%20collection/sci%20fi%20props.jpg', 'Sci-Fi Props')" data-cursor="VIEW">
+          <img src="../assets/AI%20game%20art/asset%20collection/sci%20fi%20props.jpg" alt="Sci-Fi Props" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10]/95 border border-[#232328] text-[var(--accent)]">ASSET COLLECTION</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Sci-Fi Props</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Futuristic energy cores, holographic consoles, supply pods, and hard-surface modular props.</p>
+          <button onclick="openImageModal('../assets/AI%20game%20art/asset%20collection/sci%20fi%20props.jpg', 'Sci-Fi Props')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">INSPECT ASSETS ↗</button>
+        </div>
+      </div>
+
+      <!-- AI-GAME-ART (CASUAL-GAME-ICONS): Power-Up & Boosters -->
+      <div data-topic="casual-game-icons" class="v2-card v2-ai-game-art rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+        <div class="relative h-64 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20game%20art/casual%20game%20icon%20des/power%20up%20and%20boosters.jpg', 'Power-Up & Boosters')" data-cursor="VIEW">
+          <img src="../assets/AI%20game%20art/casual%20game%20icon%20des/power%20up%20and%20boosters.jpg" alt="Power-Up & Boosters" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10]/95 border border-[#232328] text-[var(--accent)]">CASUAL GAME ICON DES</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Power-Up & Boosters</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Glossy high-readability casual game icon set for lightning boosts, shields, and multipliers.</p>
+          <button onclick="openImageModal('../assets/AI%20game%20art/casual%20game%20icon%20des/power%20up%20and%20boosters.jpg', 'Power-Up & Boosters')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">INSPECT ICONS ↗</button>
+        </div>
+      </div>
+
+      <!-- AI-GAME-ART (CASUAL-GAME-ICONS): Rewards & Collectables -->
+      <div data-topic="casual-game-icons" class="v2-card v2-ai-game-art rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+        <div class="relative h-64 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20game%20art/casual%20game%20icon%20des/rewards%20and%20collectables.jpg', 'Rewards & Collectables')" data-cursor="VIEW">
+          <img src="../assets/AI%20game%20art/casual%20game%20icon%20des/rewards%20and%20collectables.jpg" alt="Rewards & Collectables" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10]/95 border border-[#232328] text-[var(--accent)]">CASUAL GAME ICON DES</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Rewards & Collectables</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Tactile gem clusters, coin stacks, mystery chests, and progression reward UI icons.</p>
+          <button onclick="openImageModal('../assets/AI%20game%20art/casual%20game%20icon%20des/rewards%20and%20collectables.jpg', 'Rewards & Collectables')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">INSPECT ICONS ↗</button>
+        </div>
+      </div>
+
+      <!-- AI-GAME-ART (CASUAL-GAME-ICONS): Tools & Interactive Objects -->
+      <div data-topic="casual-game-icons" class="v2-card v2-ai-game-art rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+        <div class="relative h-64 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20game%20art/casual%20game%20icon%20des/tools%20%26%20interactive%20obj.jpg', 'Tools & Interactive Objects')" data-cursor="VIEW">
+          <img src="../assets/AI%20game%20art/casual%20game%20icon%20des/tools%20%26%20interactive%20obj.jpg" alt="Tools & Interactive Objects" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10]/95 border border-[#232328] text-[var(--accent)]">CASUAL GAME ICON DES</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Tools & Interactive Objects</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Readable gameplay inventory icons crafted for touch UI clarity across mobile screens.</p>
+          <button onclick="openImageModal('../assets/AI%20game%20art/casual%20game%20icon%20des/tools%20%26%20interactive%20obj.jpg', 'Tools & Interactive Objects')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">INSPECT ICONS ↗</button>
+        </div>
+      </div>
+
+      <!-- AI-GAME-ART (GAME-KEY-ART): Casual Garden Key Art -->
+      <div data-topic="game-key-art" class="v2-card v2-ai-game-art rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+        <div class="relative h-64 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20game%20art/game%20key%20art/casual%20gaden.jpg', 'Casual Garden Key Art')" data-cursor="VIEW">
+          <img src="../assets/AI%20game%20art/game%20key%20art/casual%20gaden.jpg" alt="Casual Garden Key Art" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10]/95 border border-[#232328] text-[var(--accent)]">GAME KEY ART</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Casual Garden Key Art</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Warm sunlit botanical splash screen and store key art showcasing cozy atmosphere.</p>
+          <button onclick="openImageModal('../assets/AI%20game%20art/game%20key%20art/casual%20gaden.jpg', 'Casual Garden Key Art')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">VIEW KEY ART ↗</button>
+        </div>
+      </div>
+
+      <!-- AI-GAME-ART (GAME-KEY-ART): Fantasy Adventure Key Art -->
+      <div data-topic="game-key-art" class="v2-card v2-ai-game-art rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+        <div class="relative h-64 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20game%20art/game%20key%20art/fantasy.jpg', 'Fantasy Adventure Key Art')" data-cursor="VIEW">
+          <img src="../assets/AI%20game%20art/game%20key%20art/fantasy.jpg" alt="Fantasy Adventure Key Art" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10]/95 border border-[#232328] text-[var(--accent)]">GAME KEY ART</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Fantasy Adventure Key Art</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Sweeping panoramic quest illustration balancing heroic scale, glow, and world depth.</p>
+          <button onclick="openImageModal('../assets/AI%20game%20art/game%20key%20art/fantasy.jpg', 'Fantasy Adventure Key Art')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">VIEW KEY ART ↗</button>
+        </div>
+      </div>
+
+      <!-- AI-GAME-ART (GAME-KEY-ART): Medieval Siege Key Art -->
+      <div data-topic="game-key-art" class="v2-card v2-ai-game-art rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+        <div class="relative h-64 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20game%20art/game%20key%20art/medevial.jpg', 'Medieval Siege Key Art')" data-cursor="VIEW">
+          <img src="../assets/AI%20game%20art/game%20key%20art/medevial.jpg" alt="Medieval Siege Key Art" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10]/95 border border-[#232328] text-[var(--accent)]">GAME KEY ART</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Medieval Siege Key Art</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Dramatic fortress battle composition with atmospheric fog, banners, and torchlight.</p>
+          <button onclick="openImageModal('../assets/AI%20game%20art/game%20key%20art/medevial.jpg', 'Medieval Siege Key Art')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">VIEW KEY ART ↗</button>
+        </div>
+      </div>
+
+      <!-- AI-GAME-ART (GAME-KEY-ART): Arcade Racing Key Art -->
+      <div data-topic="game-key-art" class="v2-card v2-ai-game-art rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+        <div class="relative h-64 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20game%20art/game%20key%20art/racing.jpg', 'Arcade Racing Key Art')" data-cursor="VIEW">
+          <img src="../assets/AI%20game%20art/game%20key%20art/racing.jpg" alt="Arcade Racing Key Art" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10]/95 border border-[#232328] text-[var(--accent)]">GAME KEY ART</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Arcade Racing Key Art</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">High-velocity vertical cover art featuring dynamic motion streaks and neon reflections.</p>
+          <button onclick="openImageModal('../assets/AI%20game%20art/game%20key%20art/racing.jpg', 'Arcade Racing Key Art')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">VIEW KEY ART ↗</button>
+        </div>
+      </div>
+
+      <!-- AI-GAME-ART (GAME-KEY-ART): Sci-Fi Horizon Key Art -->
+      <div data-topic="game-key-art" class="v2-card v2-ai-game-art rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+        <div class="relative h-64 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20game%20art/game%20key%20art/sci%20fi.jpg', 'Sci-Fi Horizon Key Art')" data-cursor="VIEW">
+          <img src="../assets/AI%20game%20art/game%20key%20art/sci%20fi.jpg" alt="Sci-Fi Horizon Key Art" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10]/95 border border-[#232328] text-[var(--accent)]">GAME KEY ART</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Sci-Fi Horizon Key Art</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Futuristic planetary frontier poster exploring megastructures and moody rim lighting.</p>
+          <button onclick="openImageModal('../assets/AI%20game%20art/game%20key%20art/sci%20fi.jpg', 'Sci-Fi Horizon Key Art')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">VIEW KEY ART ↗</button>
+        </div>
+      </div>
+
+      <!-- AI-GAME-ART (SEASONAL-ARTWORK): Christmas Live-Ops Art -->
+      <div data-topic="seasonal-artwork" class="v2-card v2-ai-game-art rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+        <div class="relative h-64 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20game%20art/seasonal%20artwork/christmas.jpg', 'Christmas Live-Ops Art')" data-cursor="VIEW">
+          <img src="../assets/AI%20game%20art/seasonal%20artwork/christmas.jpg" alt="Christmas Live-Ops Art" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10]/95 border border-[#232328] text-[var(--accent)]">SEASONAL ARTWORK</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Christmas Live-Ops Art</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Festive winter holiday event key art designed for seasonal game updates and store banners.</p>
+          <button onclick="openImageModal('../assets/AI%20game%20art/seasonal%20artwork/christmas.jpg', 'Christmas Live-Ops Art')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">VIEW ARTWORK ↗</button>
+        </div>
+      </div>
+
+      <!-- AI-GAME-ART (SEASONAL-ARTWORK): Diwali Festival Art -->
+      <div data-topic="seasonal-artwork" class="v2-card v2-ai-game-art rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+        <div class="relative h-64 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20game%20art/seasonal%20artwork/diwali.jpg', 'Diwali Festival Art')" data-cursor="VIEW">
+          <img src="../assets/AI%20game%20art/seasonal%20artwork/diwali.jpg" alt="Diwali Festival Art" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10]/95 border border-[#232328] text-[var(--accent)]">SEASONAL ARTWORK</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Diwali Festival Art</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Luminous festival of lights celebratory artwork with warm diyas, lanterns, and rich gold palette.</p>
+          <button onclick="openImageModal('../assets/AI%20game%20art/seasonal%20artwork/diwali.jpg', 'Diwali Festival Art')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">VIEW ARTWORK ↗</button>
+        </div>
+      </div>
+
+      <!-- AI-GAME-ART (SEASONAL-ARTWORK): Halloween Spooky Event Art -->
+      <div data-topic="seasonal-artwork" class="v2-card v2-ai-game-art rounded-2xl bg-[#151518] border border-[#232328] hover:border-[var(--accent)] overflow-hidden flex flex-col justify-between group">
+        <div class="relative h-64 bg-black cursor-pointer overflow-hidden" onclick="openImageModal('../assets/AI%20game%20art/seasonal%20artwork/halloween.jpg', 'Halloween Spooky Event Art')" data-cursor="VIEW">
+          <img src="../assets/AI%20game%20art/seasonal%20artwork/halloween.jpg" alt="Halloween Spooky Event Art" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-3 left-3 font-mono text-[9px] px-2.5 py-0.5 rounded bg-[#0E0E10]/95 border border-[#232328] text-[var(--accent)]">SEASONAL ARTWORK</span>
+        </div>
+        <div class="p-6 space-y-2.5">
+          <h4 class="font-display font-bold text-lg text-[#F2EFE9]">Halloween Spooky Event Art</h4>
+          <p class="font-mono text-xs text-[#8E8D94] leading-relaxed">Moody autumn midnight live-ops artwork featuring glowing jack-o-lanterns and eerie mist.</p>
+          <button onclick="openImageModal('../assets/AI%20game%20art/seasonal%20artwork/halloween.jpg', 'Halloween Spooky Event Art')" class="font-mono text-xs text-[var(--accent)] hover:underline pt-1">VIEW ARTWORK ↗</button>
         </div>
       </div>
 
@@ -2553,6 +2992,7 @@
             >
               <option value="" disabled selected>Select a discipline…</option>
               <option value="AI Film">AI Film / Cinematic</option>
+              <option value="AI Game Art">AI Game Art / Characters &amp; Key Art</option>
               <option value="Graphic Design">Graphic Design / Poster</option>
               <option value="UI/UX">UI / UX Design</option>
               <option value="Game Design">Game Design / 3D Env</option>
@@ -2638,6 +3078,29 @@
     </div>
   </div>
 
+  <!-- Character Pair Modal (Character + Full Sheet) -->
+  <div id="pair-modal" class="fixed inset-0 z-50 bg-[#0E0E10]/95 backdrop-blur-md flex flex-col items-center justify-center p-4 cursor-pointer" style="display:none" onclick="if(event.target === this) closePairModal()">
+    <div class="w-full max-w-6xl flex flex-wrap justify-between items-center gap-3 pb-4 text-[#F2EFE9] font-mono text-xs" onclick="event.stopPropagation()">
+      <span id="pair-modal-title" class="font-bold text-[var(--accent)]">CHARACTER &amp; FULL SHEET</span>
+      <div class="flex items-center gap-2">
+        <button onclick="setPairModalView('both')" id="pair-view-both" class="px-3 py-1.5 rounded-full bg-[var(--accent)] text-[#0E0E10] font-bold transition-all">SIDE BY SIDE</button>
+        <button onclick="setPairModalView('char')" id="pair-view-char" class="px-3 py-1.5 rounded-full bg-[#151518] text-[#8E8D94] border border-[#232328] hover:text-[#F2EFE9] transition-all">CHARACTER</button>
+        <button onclick="setPairModalView('sheet')" id="pair-view-sheet" class="px-3 py-1.5 rounded-full bg-[#151518] text-[#8E8D94] border border-[#232328] hover:text-[#F2EFE9] transition-all">FULL SHEET</button>
+        <button onclick="closePairModal()" class="text-[#8E8D94] hover:text-[#F2EFE9] px-3 py-1.5 border border-[#232328] rounded-full ml-2">✕ CLOSE (ESC)</button>
+      </div>
+    </div>
+    <div id="pair-modal-grid" class="w-full max-w-6xl grid grid-cols-1 md:grid-cols-12 gap-4 items-center max-h-[82vh]" onclick="event.stopPropagation()">
+      <div id="pair-char-wrap" class="md:col-span-5 flex flex-col items-center bg-black rounded-2xl border border-[#232328] p-2 overflow-hidden">
+        <span class="self-start font-mono text-[10px] text-[#8E8D94] px-2 py-1">CHARACTER RENDER</span>
+        <img id="pair-modal-char-img" src="" alt="Character Render" class="w-full max-h-[72vh] object-contain rounded-xl">
+      </div>
+      <div id="pair-sheet-wrap" class="md:col-span-7 flex flex-col items-center bg-black rounded-2xl border border-[#232328] p-2 overflow-hidden">
+        <span class="self-start font-mono text-[10px] text-[var(--accent)] px-2 py-1">FULL DESIGN SHEET</span>
+        <img id="pair-modal-sheet-img" src="" alt="Full Sheet" class="w-full max-h-[72vh] object-contain rounded-xl">
+      </div>
+    </div>
+  </div>
+
   <!-- ======================================================== -->
   <!-- INTERACTIONS JAVASCRIPT LOGIC                            -->
   <!-- ======================================================== -->
@@ -2686,7 +3149,7 @@
       }
     }
 
-    // 3. Filter Discipline Works Gallery
+    // 3. Filter Discipline Works Gallery & AI Game Art Sub-Topics
     function filterV2Work(category) {
       document.querySelectorAll('.v2-filter-btn').forEach(btn => {
         btn.classList.remove('bg-[var(--accent)]', 'text-[#0E0E10]', 'font-bold');
@@ -2699,9 +3162,49 @@
         activeBtn.classList.remove('bg-[#151518]', 'text-[#8E8D94]');
       }
 
+      const topicBar = document.getElementById('ai-game-art-topics');
+      if (topicBar) {
+        if (category === 'ai-game-art') {
+          topicBar.classList.remove('hidden');
+          topicBar.classList.add('flex');
+          filterGameArtTopic('all');
+          return;
+        } else {
+          topicBar.classList.add('hidden');
+          topicBar.classList.remove('flex');
+        }
+      }
+
       const cards = document.querySelectorAll('.v2-card');
       cards.forEach(card => {
         if (category === 'all' || card.classList.contains('v2-' + category)) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    function filterGameArtTopic(topic) {
+      document.querySelectorAll('.topic-filter-btn').forEach(btn => {
+        btn.classList.remove('bg-[#F2EFE9]', 'text-[#0E0E10]', 'font-bold');
+        btn.classList.add('bg-[#151518]', 'text-[#8E8D94]', 'border-[#232328]');
+      });
+
+      const activeTopicBtn = document.getElementById('topicbtn-' + topic);
+      if (activeTopicBtn) {
+        activeTopicBtn.classList.add('bg-[#F2EFE9]', 'text-[#0E0E10]', 'font-bold');
+        activeTopicBtn.classList.remove('bg-[#151518]', 'text-[#8E8D94]');
+      }
+
+      const cards = document.querySelectorAll('.v2-card');
+      cards.forEach(card => {
+        if (!card.classList.contains('v2-ai-game-art')) {
+          card.style.display = 'none';
+          return;
+        }
+        const cardTopic = card.getAttribute('data-topic');
+        if (topic === 'all' || cardTopic === topic) {
           card.style.display = 'flex';
         } else {
           card.style.display = 'none';
@@ -2761,6 +3264,56 @@
       document.body.style.overflow = '';
     }
 
+    function openCharacterPairModal(charSrc, sheetSrc, title) {
+      const modal = document.getElementById('pair-modal');
+      document.getElementById('pair-modal-title').innerText = title.toUpperCase() + ' — CHARACTER & FULL SHEET';
+      document.getElementById('pair-modal-char-img').src = charSrc;
+      document.getElementById('pair-modal-sheet-img').src = sheetSrc;
+      setPairModalView('both');
+      modal.style.display = 'flex';
+      document.body.style.overflow = 'hidden';
+    }
+
+    function setPairModalView(mode) {
+      const charWrap = document.getElementById('pair-char-wrap');
+      const sheetWrap = document.getElementById('pair-sheet-wrap');
+      const grid = document.getElementById('pair-modal-grid');
+
+      ['both', 'char', 'sheet'].forEach(m => {
+        const b = document.getElementById('pair-view-' + m);
+        if (!b) return;
+        if (m === mode) {
+          b.className = 'px-3 py-1.5 rounded-full bg-[var(--accent)] text-[#0E0E10] font-bold transition-all';
+        } else {
+          b.className = 'px-3 py-1.5 rounded-full bg-[#151518] text-[#8E8D94] border border-[#232328] hover:text-[#F2EFE9] transition-all';
+        }
+      });
+
+      if (mode === 'both') {
+        charWrap.style.display = 'flex';
+        sheetWrap.style.display = 'flex';
+        charWrap.className = 'md:col-span-5 flex flex-col items-center bg-black rounded-2xl border border-[#232328] p-2 overflow-hidden';
+        sheetWrap.className = 'md:col-span-7 flex flex-col items-center bg-black rounded-2xl border border-[#232328] p-2 overflow-hidden';
+      } else if (mode === 'char') {
+        charWrap.style.display = 'flex';
+        sheetWrap.style.display = 'none';
+        charWrap.className = 'md:col-span-12 flex flex-col items-center bg-black rounded-2xl border border-[#232328] p-2 overflow-hidden';
+      } else {
+        charWrap.style.display = 'none';
+        sheetWrap.style.display = 'flex';
+        sheetWrap.className = 'md:col-span-12 flex flex-col items-center bg-black rounded-2xl border border-[#232328] p-2 overflow-hidden';
+      }
+    }
+
+    function closePairModal() {
+      const modal = document.getElementById('pair-modal');
+      if (!modal) return;
+      modal.style.display = 'none';
+      document.getElementById('pair-modal-char-img').src = '';
+      document.getElementById('pair-modal-sheet-img').src = '';
+      document.body.style.overflow = '';
+    }
+
     // 5. One-click Accent Switcher
     function setThemeAccent(hexColor) {
       document.documentElement.style.setProperty('--accent', hexColor);
@@ -2776,6 +3329,7 @@
         closeVideoModal();
         closeImageModal();
         closeBehanceModal();
+        closePairModal();
       }
     });
   
